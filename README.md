@@ -52,4 +52,8 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/ninawekunal/leetcode-submissions/tree/master/0692-top-k-frequent-words) |
+## Database
+|  |
+| ------- |
+| [0197-rising-temperature](https://github.com/ninawekunal/leetcode-submissions/tree/master/0197-rising-temperature) |
 <!---LeetCode Topics End-->
