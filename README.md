@@ -56,4 +56,5 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0197-rising-temperature](https://github.com/ninawekunal/leetcode-submissions/tree/master/0197-rising-temperature) |
+| [0596-classes-with-at-least-5-students](https://github.com/ninawekunal/leetcode-submissions/tree/master/0596-classes-with-at-least-5-students) |
 <!---LeetCode Topics End-->
