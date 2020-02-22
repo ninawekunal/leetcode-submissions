@@ -60,4 +60,5 @@ Submissions from my leetcode
 | [0620-not-boring-movies](https://github.com/ninawekunal/leetcode-submissions/tree/master/0620-not-boring-movies) |
 | [0595-big-countries](https://github.com/ninawekunal/leetcode-submissions/tree/master/0595-big-countries) |
 | [0627-swap-sex-of-employees](https://github.com/ninawekunal/leetcode-submissions/tree/master/0627-swap-sex-of-employees) |
+| [0175-combine-two-tables](https://github.com/ninawekunal/leetcode-submissions/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
