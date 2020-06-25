@@ -70,8 +70,13 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0203-remove-linked-list-elements) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Recursion
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0203-remove-linked-list-elements) |
+## Math
+|  |
+| ------- |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 <!---LeetCode Topics End-->
