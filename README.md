@@ -75,8 +75,14 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0203-remove-linked-list-elements) |
+| [0231-power-of-two](https://github.com/ninawekunal/leetcode-submissions/tree/master/0231-power-of-two) |
 ## Math
 |  |
 | ------- |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+| [0231-power-of-two](https://github.com/ninawekunal/leetcode-submissions/tree/master/0231-power-of-two) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/ninawekunal/leetcode-submissions/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
