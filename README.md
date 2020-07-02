@@ -9,6 +9,7 @@ Submissions from my leetcode
 | [0001-two-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0001-two-sum) |
 | [0692-top-k-frequent-words](https://github.com/ninawekunal/leetcode-submissions/tree/master/0692-top-k-frequent-words) |
 | [1480-running-sum-of-1d-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/1480-running-sum-of-1d-array) |
+| [1470-shuffle-the-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/1470-shuffle-the-array) |
 ## Hash Table
 |  |
 | ------- |
