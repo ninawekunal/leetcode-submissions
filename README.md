@@ -73,11 +73,13 @@ Submissions from my leetcode
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0203-remove-linked-list-elements) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+| [0021-merge-two-sorted-lists](https://github.com/ninawekunal/leetcode-submissions/tree/master/0021-merge-two-sorted-lists) |
 ## Recursion
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0203-remove-linked-list-elements) |
 | [0231-power-of-two](https://github.com/ninawekunal/leetcode-submissions/tree/master/0231-power-of-two) |
+| [0021-merge-two-sorted-lists](https://github.com/ninawekunal/leetcode-submissions/tree/master/0021-merge-two-sorted-lists) |
 ## Math
 |  |
 | ------- |
