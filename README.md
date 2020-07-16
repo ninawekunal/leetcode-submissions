@@ -87,6 +87,7 @@ Submissions from my leetcode
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [0231-power-of-two](https://github.com/ninawekunal/leetcode-submissions/tree/master/0231-power-of-two) |
 | [0069-sqrtx](https://github.com/ninawekunal/leetcode-submissions/tree/master/0069-sqrtx) |
+| [0367-valid-perfect-square](https://github.com/ninawekunal/leetcode-submissions/tree/master/0367-valid-perfect-square) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -103,6 +104,7 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/ninawekunal/leetcode-submissions/tree/master/0069-sqrtx) |
+| [0367-valid-perfect-square](https://github.com/ninawekunal/leetcode-submissions/tree/master/0367-valid-perfect-square) |
 ## Newton's Method
 |  |
 | ------- |
