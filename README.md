@@ -86,6 +86,7 @@ Submissions from my leetcode
 | ------- |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [0231-power-of-two](https://github.com/ninawekunal/leetcode-submissions/tree/master/0231-power-of-two) |
+| [0069-sqrtx](https://github.com/ninawekunal/leetcode-submissions/tree/master/0069-sqrtx) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -98,4 +99,12 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/ninawekunal/leetcode-submissions/tree/master/0027-remove-element) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/ninawekunal/leetcode-submissions/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/ninawekunal/leetcode-submissions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
