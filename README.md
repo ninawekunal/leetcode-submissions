@@ -88,6 +88,7 @@ Submissions from my leetcode
 | [0231-power-of-two](https://github.com/ninawekunal/leetcode-submissions/tree/master/0231-power-of-two) |
 | [0069-sqrtx](https://github.com/ninawekunal/leetcode-submissions/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/ninawekunal/leetcode-submissions/tree/master/0367-valid-perfect-square) |
+| [0258-add-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/0258-add-digits) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -109,4 +110,12 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/ninawekunal/leetcode-submissions/tree/master/0069-sqrtx) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
