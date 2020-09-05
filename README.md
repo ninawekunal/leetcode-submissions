@@ -11,6 +11,7 @@ Submissions from my leetcode
 | [1480-running-sum-of-1d-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/1480-running-sum-of-1d-array) |
 | [1470-shuffle-the-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/1470-shuffle-the-array) |
 | [0027-remove-element](https://github.com/ninawekunal/leetcode-submissions/tree/master/0027-remove-element) |
+| [0414-third-maximum-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0414-third-maximum-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -44,6 +45,7 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/ninawekunal/leetcode-submissions/tree/master/0692-top-k-frequent-words) |
+| [0414-third-maximum-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0414-third-maximum-number) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
