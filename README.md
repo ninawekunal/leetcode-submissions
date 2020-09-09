@@ -12,6 +12,7 @@ Submissions from my leetcode
 | [1470-shuffle-the-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/1470-shuffle-the-array) |
 | [0027-remove-element](https://github.com/ninawekunal/leetcode-submissions/tree/master/0027-remove-element) |
 | [0414-third-maximum-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0414-third-maximum-number) |
+| [0905-sort-array-by-parity](https://github.com/ninawekunal/leetcode-submissions/tree/master/0905-sort-array-by-parity) |
 ## Hash Table
 |  |
 | ------- |
@@ -46,6 +47,7 @@ Submissions from my leetcode
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/ninawekunal/leetcode-submissions/tree/master/0692-top-k-frequent-words) |
 | [0414-third-maximum-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0414-third-maximum-number) |
+| [0905-sort-array-by-parity](https://github.com/ninawekunal/leetcode-submissions/tree/master/0905-sort-array-by-parity) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -106,6 +108,7 @@ Submissions from my leetcode
 | ------- |
 | [0027-remove-element](https://github.com/ninawekunal/leetcode-submissions/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0905-sort-array-by-parity](https://github.com/ninawekunal/leetcode-submissions/tree/master/0905-sort-array-by-parity) |
 ## Binary Search
 |  |
 | ------- |
