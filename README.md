@@ -15,6 +15,7 @@ Submissions from my leetcode
 | [0905-sort-array-by-parity](https://github.com/ninawekunal/leetcode-submissions/tree/master/0905-sort-array-by-parity) |
 | [0832-flipping-an-image](https://github.com/ninawekunal/leetcode-submissions/tree/master/0832-flipping-an-image) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/ninawekunal/leetcode-submissions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [0485-max-consecutive-ones](https://github.com/ninawekunal/leetcode-submissions/tree/master/0485-max-consecutive-ones) |
 ## Hash Table
 |  |
 | ------- |
