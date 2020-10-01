@@ -16,6 +16,7 @@ Submissions from my leetcode
 | [0832-flipping-an-image](https://github.com/ninawekunal/leetcode-submissions/tree/master/0832-flipping-an-image) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/ninawekunal/leetcode-submissions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [0485-max-consecutive-ones](https://github.com/ninawekunal/leetcode-submissions/tree/master/0485-max-consecutive-ones) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Hash Table
 |  |
 | ------- |
@@ -98,6 +99,7 @@ Submissions from my leetcode
 | [0069-sqrtx](https://github.com/ninawekunal/leetcode-submissions/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/ninawekunal/leetcode-submissions/tree/master/0367-valid-perfect-square) |
 | [0258-add-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/0258-add-digits) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Bit Manipulation
 |  |
 | ------- |
