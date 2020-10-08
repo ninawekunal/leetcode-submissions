@@ -100,6 +100,7 @@ Submissions from my leetcode
 | [0367-valid-perfect-square](https://github.com/ninawekunal/leetcode-submissions/tree/master/0367-valid-perfect-square) |
 | [0258-add-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/0258-add-digits) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [0007-reverse-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/0007-reverse-integer) |
 ## Bit Manipulation
 |  |
 | ------- |
