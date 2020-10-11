@@ -17,6 +17,7 @@ Submissions from my leetcode
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/ninawekunal/leetcode-submissions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [0485-max-consecutive-ones](https://github.com/ninawekunal/leetcode-submissions/tree/master/0485-max-consecutive-ones) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [0136-single-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0136-single-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -106,6 +107,7 @@ Submissions from my leetcode
 | ------- |
 | [0231-power-of-two](https://github.com/ninawekunal/leetcode-submissions/tree/master/0231-power-of-two) |
 | [0832-flipping-an-image](https://github.com/ninawekunal/leetcode-submissions/tree/master/0832-flipping-an-image) |
+| [0136-single-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0136-single-number) |
 ## Prefix Sum
 |  |
 | ------- |
