@@ -18,6 +18,7 @@ Submissions from my leetcode
 | [0485-max-consecutive-ones](https://github.com/ninawekunal/leetcode-submissions/tree/master/0485-max-consecutive-ones) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [0136-single-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0136-single-number) |
+| [0189-rotate-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0189-rotate-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -102,6 +103,7 @@ Submissions from my leetcode
 | [0258-add-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/0258-add-digits) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [0007-reverse-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/0007-reverse-integer) |
+| [0189-rotate-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0189-rotate-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -119,6 +121,7 @@ Submissions from my leetcode
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0905-sort-array-by-parity](https://github.com/ninawekunal/leetcode-submissions/tree/master/0905-sort-array-by-parity) |
 | [0832-flipping-an-image](https://github.com/ninawekunal/leetcode-submissions/tree/master/0832-flipping-an-image) |
+| [0189-rotate-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0189-rotate-array) |
 ## Binary Search
 |  |
 | ------- |
