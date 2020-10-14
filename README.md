@@ -19,6 +19,7 @@ Submissions from my leetcode
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [0136-single-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0189-rotate-array) |
+| [0717-1-bit-and-2-bit-characters](https://github.com/ninawekunal/leetcode-submissions/tree/master/0717-1-bit-and-2-bit-characters) |
 ## Hash Table
 |  |
 | ------- |
