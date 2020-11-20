@@ -21,6 +21,7 @@ Submissions from my leetcode
 | [0189-rotate-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0189-rotate-array) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/ninawekunal/leetcode-submissions/tree/master/0717-1-bit-and-2-bit-characters) |
 | [0503-next-greater-element-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
+| [1019-next-greater-node-in-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/1019-next-greater-node-in-linked-list) |
 ## Hash Table
 |  |
 | ------- |
@@ -44,6 +45,7 @@ Submissions from my leetcode
 | ------- |
 | [0020-valid-parentheses](https://github.com/ninawekunal/leetcode-submissions/tree/master/0020-valid-parentheses) |
 | [0503-next-greater-element-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
+| [1019-next-greater-node-in-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/1019-next-greater-node-in-linked-list) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -92,6 +94,7 @@ Submissions from my leetcode
 | [0021-merge-two-sorted-lists](https://github.com/ninawekunal/leetcode-submissions/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0237-delete-node-in-a-linked-list) |
+| [1019-next-greater-node-in-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/1019-next-greater-node-in-linked-list) |
 ## Recursion
 |  |
 | ------- |
@@ -169,4 +172,5 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
+| [1019-next-greater-node-in-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/1019-next-greater-node-in-linked-list) |
 <!---LeetCode Topics End-->
