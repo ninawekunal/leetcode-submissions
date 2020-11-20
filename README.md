@@ -20,6 +20,7 @@ Submissions from my leetcode
 | [0136-single-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0189-rotate-array) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/ninawekunal/leetcode-submissions/tree/master/0717-1-bit-and-2-bit-characters) |
+| [0503-next-greater-element-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -42,6 +43,7 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ninawekunal/leetcode-submissions/tree/master/0020-valid-parentheses) |
+| [0503-next-greater-element-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -163,4 +165,8 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/ninawekunal/leetcode-submissions/tree/master/0832-flipping-an-image) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0503-next-greater-element-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
