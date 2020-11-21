@@ -46,6 +46,7 @@ Submissions from my leetcode
 | [0020-valid-parentheses](https://github.com/ninawekunal/leetcode-submissions/tree/master/0020-valid-parentheses) |
 | [0503-next-greater-element-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 | [1019-next-greater-node-in-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/1019-next-greater-node-in-linked-list) |
+| [0901-online-stock-span](https://github.com/ninawekunal/leetcode-submissions/tree/master/0901-online-stock-span) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -173,4 +174,13 @@ Submissions from my leetcode
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 | [1019-next-greater-node-in-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/1019-next-greater-node-in-linked-list) |
+| [0901-online-stock-span](https://github.com/ninawekunal/leetcode-submissions/tree/master/0901-online-stock-span) |
+## Design
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/ninawekunal/leetcode-submissions/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/ninawekunal/leetcode-submissions/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
