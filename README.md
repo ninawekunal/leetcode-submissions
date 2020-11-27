@@ -22,6 +22,7 @@ Submissions from my leetcode
 | [0717-1-bit-and-2-bit-characters](https://github.com/ninawekunal/leetcode-submissions/tree/master/0717-1-bit-and-2-bit-characters) |
 | [0503-next-greater-element-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 | [1019-next-greater-node-in-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/1019-next-greater-node-in-linked-list) |
+| [0085-maximal-rectangle](https://github.com/ninawekunal/leetcode-submissions/tree/master/0085-maximal-rectangle) |
 ## Hash Table
 |  |
 | ------- |
@@ -47,6 +48,7 @@ Submissions from my leetcode
 | [0503-next-greater-element-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 | [1019-next-greater-node-in-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/1019-next-greater-node-in-linked-list) |
 | [0901-online-stock-span](https://github.com/ninawekunal/leetcode-submissions/tree/master/0901-online-stock-span) |
+| [0085-maximal-rectangle](https://github.com/ninawekunal/leetcode-submissions/tree/master/0085-maximal-rectangle) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -169,12 +171,14 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/ninawekunal/leetcode-submissions/tree/master/0832-flipping-an-image) |
+| [0085-maximal-rectangle](https://github.com/ninawekunal/leetcode-submissions/tree/master/0085-maximal-rectangle) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0503-next-greater-element-ii) |
 | [1019-next-greater-node-in-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/1019-next-greater-node-in-linked-list) |
 | [0901-online-stock-span](https://github.com/ninawekunal/leetcode-submissions/tree/master/0901-online-stock-span) |
+| [0085-maximal-rectangle](https://github.com/ninawekunal/leetcode-submissions/tree/master/0085-maximal-rectangle) |
 ## Design
 |  |
 | ------- |
@@ -183,4 +187,8 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/ninawekunal/leetcode-submissions/tree/master/0901-online-stock-span) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0085-maximal-rectangle](https://github.com/ninawekunal/leetcode-submissions/tree/master/0085-maximal-rectangle) |
 <!---LeetCode Topics End-->
