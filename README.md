@@ -49,6 +49,7 @@ Submissions from my leetcode
 | [1019-next-greater-node-in-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/1019-next-greater-node-in-linked-list) |
 | [0901-online-stock-span](https://github.com/ninawekunal/leetcode-submissions/tree/master/0901-online-stock-span) |
 | [0085-maximal-rectangle](https://github.com/ninawekunal/leetcode-submissions/tree/master/0085-maximal-rectangle) |
+| [0155-min-stack](https://github.com/ninawekunal/leetcode-submissions/tree/master/0155-min-stack) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -183,6 +184,7 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/ninawekunal/leetcode-submissions/tree/master/0901-online-stock-span) |
+| [0155-min-stack](https://github.com/ninawekunal/leetcode-submissions/tree/master/0155-min-stack) |
 ## Data Stream
 |  |
 | ------- |
