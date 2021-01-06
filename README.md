@@ -31,6 +31,7 @@ Submissions from my leetcode
 | [0001-two-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ninawekunal/leetcode-submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0692-top-k-frequent-words](https://github.com/ninawekunal/leetcode-submissions/tree/master/0692-top-k-frequent-words) |
+| [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
 ## String
 |  |
 | ------- |
@@ -39,6 +40,7 @@ Submissions from my leetcode
 | [0692-top-k-frequent-words](https://github.com/ninawekunal/leetcode-submissions/tree/master/0692-top-k-frequent-words) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0008-string-to-integer-atoi](https://github.com/ninawekunal/leetcode-submissions/tree/master/0008-string-to-integer-atoi) |
+| [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
 ## Sliding Window
 |  |
 | ------- |
@@ -69,21 +71,25 @@ Submissions from my leetcode
 | [0905-sort-array-by-parity](https://github.com/ninawekunal/leetcode-submissions/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0912-sort-an-array) |
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
+| [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/ninawekunal/leetcode-submissions/tree/master/0692-top-k-frequent-words) |
 | [0912-sort-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0912-sort-an-array) |
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
+| [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
 ## Bucket Sort
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/ninawekunal/leetcode-submissions/tree/master/0692-top-k-frequent-words) |
 | [0912-sort-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0912-sort-an-array) |
+| [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
 ## Counting
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/ninawekunal/leetcode-submissions/tree/master/0692-top-k-frequent-words) |
+| [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
 ## Database
 |  |
 | ------- |
