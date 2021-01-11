@@ -25,6 +25,7 @@ Submissions from my leetcode
 | [0085-maximal-rectangle](https://github.com/ninawekunal/leetcode-submissions/tree/master/0085-maximal-rectangle) |
 | [0912-sort-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0912-sort-an-array) |
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -155,6 +156,7 @@ Submissions from my leetcode
 | [0069-sqrtx](https://github.com/ninawekunal/leetcode-submissions/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/ninawekunal/leetcode-submissions/tree/master/0367-valid-perfect-square) |
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 ## Newton's Method
 |  |
 | ------- |
