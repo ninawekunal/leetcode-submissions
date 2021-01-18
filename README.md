@@ -26,6 +26,7 @@ Submissions from my leetcode
 | [0912-sort-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0912-sort-an-array) |
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/ninawekunal/leetcode-submissions/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Hash Table
 |  |
 | ------- |
@@ -157,6 +158,7 @@ Submissions from my leetcode
 | [0367-valid-perfect-square](https://github.com/ninawekunal/leetcode-submissions/tree/master/0367-valid-perfect-square) |
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/ninawekunal/leetcode-submissions/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Newton's Method
 |  |
 | ------- |
