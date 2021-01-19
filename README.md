@@ -27,6 +27,7 @@ Submissions from my leetcode
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/ninawekunal/leetcode-submissions/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0540-single-element-in-a-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0540-single-element-in-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -159,6 +160,7 @@ Submissions from my leetcode
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/ninawekunal/leetcode-submissions/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0540-single-element-in-a-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0540-single-element-in-a-sorted-array) |
 ## Newton's Method
 |  |
 | ------- |
