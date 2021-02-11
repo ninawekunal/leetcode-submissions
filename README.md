@@ -231,4 +231,20 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0912-sort-an-array) |
+## Tree
+|  |
+| ------- |
+| [0501-find-mode-in-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0501-find-mode-in-binary-search-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0501-find-mode-in-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0501-find-mode-in-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0501-find-mode-in-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0501-find-mode-in-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0501-find-mode-in-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0501-find-mode-in-binary-search-tree) |
 <!---LeetCode Topics End-->
