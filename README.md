@@ -58,6 +58,7 @@ Submissions from my leetcode
 | [0901-online-stock-span](https://github.com/ninawekunal/leetcode-submissions/tree/master/0901-online-stock-span) |
 | [0085-maximal-rectangle](https://github.com/ninawekunal/leetcode-submissions/tree/master/0085-maximal-rectangle) |
 | [0155-min-stack](https://github.com/ninawekunal/leetcode-submissions/tree/master/0155-min-stack) |
+| [0145-binary-tree-postorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0145-binary-tree-postorder-traversal) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -235,10 +236,12 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0501-find-mode-in-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0501-find-mode-in-binary-search-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0145-binary-tree-postorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0501-find-mode-in-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0501-find-mode-in-binary-search-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0145-binary-tree-postorder-traversal) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -247,4 +250,5 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0501-find-mode-in-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0501-find-mode-in-binary-search-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0145-binary-tree-postorder-traversal) |
 <!---LeetCode Topics End-->
