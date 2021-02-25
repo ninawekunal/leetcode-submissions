@@ -238,6 +238,7 @@ Submissions from my leetcode
 | [0501-find-mode-in-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0102-binary-tree-level-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0429-n-ary-tree-level-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0429-n-ary-tree-level-order-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -257,4 +258,5 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0429-n-ary-tree-level-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0429-n-ary-tree-level-order-traversal) |
 <!---LeetCode Topics End-->
