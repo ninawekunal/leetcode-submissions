@@ -28,6 +28,7 @@ Submissions from my leetcode
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/ninawekunal/leetcode-submissions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0540-single-element-in-a-sorted-array) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Hash Table
 |  |
 | ------- |
@@ -162,6 +163,7 @@ Submissions from my leetcode
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/ninawekunal/leetcode-submissions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0540-single-element-in-a-sorted-array) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Newton's Method
 |  |
 | ------- |
@@ -196,6 +198,7 @@ Submissions from my leetcode
 | ------- |
 | [0832-flipping-an-image](https://github.com/ninawekunal/leetcode-submissions/tree/master/0832-flipping-an-image) |
 | [0085-maximal-rectangle](https://github.com/ninawekunal/leetcode-submissions/tree/master/0085-maximal-rectangle) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Monotonic Stack
 |  |
 | ------- |
