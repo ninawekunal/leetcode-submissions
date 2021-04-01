@@ -60,6 +60,7 @@ Submissions from my leetcode
 | [0085-maximal-rectangle](https://github.com/ninawekunal/leetcode-submissions/tree/master/0085-maximal-rectangle) |
 | [0155-min-stack](https://github.com/ninawekunal/leetcode-submissions/tree/master/0155-min-stack) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0234-palindrome-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0234-palindrome-linked-list) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -118,12 +119,14 @@ Submissions from my leetcode
 | [0083-remove-duplicates-from-sorted-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0237-delete-node-in-a-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/1019-next-greater-node-in-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0234-palindrome-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0203-remove-linked-list-elements) |
 | [0231-power-of-two](https://github.com/ninawekunal/leetcode-submissions/tree/master/0231-power-of-two) |
 | [0021-merge-two-sorted-lists](https://github.com/ninawekunal/leetcode-submissions/tree/master/0021-merge-two-sorted-lists) |
+| [0234-palindrome-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0234-palindrome-linked-list) |
 ## Math
 |  |
 | ------- |
@@ -154,6 +157,7 @@ Submissions from my leetcode
 | [0832-flipping-an-image](https://github.com/ninawekunal/leetcode-submissions/tree/master/0832-flipping-an-image) |
 | [0189-rotate-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0189-rotate-array) |
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
+| [0234-palindrome-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0234-palindrome-linked-list) |
 ## Binary Search
 |  |
 | ------- |
