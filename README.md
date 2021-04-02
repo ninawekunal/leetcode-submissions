@@ -29,6 +29,7 @@ Submissions from my leetcode
 | [0744-find-smallest-letter-greater-than-target](https://github.com/ninawekunal/leetcode-submissions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0540-single-element-in-a-sorted-array) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [0739-daily-temperatures](https://github.com/ninawekunal/leetcode-submissions/tree/master/0739-daily-temperatures) |
 ## Hash Table
 |  |
 | ------- |
@@ -61,6 +62,7 @@ Submissions from my leetcode
 | [0155-min-stack](https://github.com/ninawekunal/leetcode-submissions/tree/master/0155-min-stack) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0234-palindrome-linked-list) |
+| [0739-daily-temperatures](https://github.com/ninawekunal/leetcode-submissions/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -210,6 +212,7 @@ Submissions from my leetcode
 | [1019-next-greater-node-in-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/1019-next-greater-node-in-linked-list) |
 | [0901-online-stock-span](https://github.com/ninawekunal/leetcode-submissions/tree/master/0901-online-stock-span) |
 | [0085-maximal-rectangle](https://github.com/ninawekunal/leetcode-submissions/tree/master/0085-maximal-rectangle) |
+| [0739-daily-temperatures](https://github.com/ninawekunal/leetcode-submissions/tree/master/0739-daily-temperatures) |
 ## Design
 |  |
 | ------- |
