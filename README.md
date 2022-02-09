@@ -30,6 +30,7 @@ Submissions from my leetcode
 | [0540-single-element-in-a-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0540-single-element-in-a-sorted-array) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [0739-daily-temperatures](https://github.com/ninawekunal/leetcode-submissions/tree/master/0739-daily-temperatures) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/ninawekunal/leetcode-submissions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Hash Table
 |  |
 | ------- |
@@ -47,6 +48,7 @@ Submissions from my leetcode
 | [0008-string-to-integer-atoi](https://github.com/ninawekunal/leetcode-submissions/tree/master/0008-string-to-integer-atoi) |
 | [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
 | [0696-count-binary-substrings](https://github.com/ninawekunal/leetcode-submissions/tree/master/0696-count-binary-substrings) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/ninawekunal/leetcode-submissions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Sliding Window
 |  |
 | ------- |
@@ -141,6 +143,7 @@ Submissions from my leetcode
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [0007-reverse-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/0007-reverse-integer) |
 | [0189-rotate-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0189-rotate-array) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/ninawekunal/leetcode-submissions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -207,6 +210,7 @@ Submissions from my leetcode
 | [0832-flipping-an-image](https://github.com/ninawekunal/leetcode-submissions/tree/master/0832-flipping-an-image) |
 | [0085-maximal-rectangle](https://github.com/ninawekunal/leetcode-submissions/tree/master/0085-maximal-rectangle) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/ninawekunal/leetcode-submissions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Monotonic Stack
 |  |
 | ------- |
