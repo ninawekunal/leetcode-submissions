@@ -46,6 +46,7 @@ Submissions from my leetcode
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0008-string-to-integer-atoi](https://github.com/ninawekunal/leetcode-submissions/tree/master/0008-string-to-integer-atoi) |
 | [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
+| [0696-count-binary-substrings](https://github.com/ninawekunal/leetcode-submissions/tree/master/0696-count-binary-substrings) |
 ## Sliding Window
 |  |
 | ------- |
@@ -160,6 +161,7 @@ Submissions from my leetcode
 | [0189-rotate-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0189-rotate-array) |
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
 | [0234-palindrome-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0234-palindrome-linked-list) |
+| [0696-count-binary-substrings](https://github.com/ninawekunal/leetcode-submissions/tree/master/0696-count-binary-substrings) |
 ## Binary Search
 |  |
 | ------- |
