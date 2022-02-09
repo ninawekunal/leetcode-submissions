@@ -31,6 +31,7 @@ Submissions from my leetcode
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [0739-daily-temperatures](https://github.com/ninawekunal/leetcode-submissions/tree/master/0739-daily-temperatures) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/ninawekunal/leetcode-submissions/tree/master/2125-number-of-laser-beams-in-a-bank) |
+| [0084-largest-rectangle-in-histogram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0084-largest-rectangle-in-histogram) |
 ## Hash Table
 |  |
 | ------- |
@@ -66,6 +67,7 @@ Submissions from my leetcode
 | [0145-binary-tree-postorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0234-palindrome-linked-list) |
 | [0739-daily-temperatures](https://github.com/ninawekunal/leetcode-submissions/tree/master/0739-daily-temperatures) |
+| [0084-largest-rectangle-in-histogram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0084-largest-rectangle-in-histogram) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -219,6 +221,7 @@ Submissions from my leetcode
 | [0901-online-stock-span](https://github.com/ninawekunal/leetcode-submissions/tree/master/0901-online-stock-span) |
 | [0085-maximal-rectangle](https://github.com/ninawekunal/leetcode-submissions/tree/master/0085-maximal-rectangle) |
 | [0739-daily-temperatures](https://github.com/ninawekunal/leetcode-submissions/tree/master/0739-daily-temperatures) |
+| [0084-largest-rectangle-in-histogram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0084-largest-rectangle-in-histogram) |
 ## Design
 |  |
 | ------- |
@@ -275,4 +278,8 @@ Submissions from my leetcode
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0429-n-ary-tree-level-order-traversal) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
