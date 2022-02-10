@@ -32,6 +32,7 @@ Submissions from my leetcode
 | [0739-daily-temperatures](https://github.com/ninawekunal/leetcode-submissions/tree/master/0739-daily-temperatures) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/ninawekunal/leetcode-submissions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0084-largest-rectangle-in-histogram) |
+| [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
 ## Hash Table
 |  |
 | ------- |
@@ -85,6 +86,7 @@ Submissions from my leetcode
 | [0912-sort-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0912-sort-an-array) |
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
+| [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -92,6 +94,7 @@ Submissions from my leetcode
 | [0912-sort-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0912-sort-an-array) |
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
+| [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -156,6 +159,7 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/1480-running-sum-of-1d-array) |
+| [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
 ## Two Pointers
 |  |
 | ------- |
@@ -186,6 +190,7 @@ Submissions from my leetcode
 | ------- |
 | [0258-add-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/0258-add-digits) |
 | [0832-flipping-an-image](https://github.com/ninawekunal/leetcode-submissions/tree/master/0832-flipping-an-image) |
+| [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
 ## Number Theory
 |  |
 | ------- |
