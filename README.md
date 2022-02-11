@@ -33,6 +33,7 @@ Submissions from my leetcode
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/ninawekunal/leetcode-submissions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0084-largest-rectangle-in-histogram) |
 | [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
+| [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -87,6 +88,7 @@ Submissions from my leetcode
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
 | [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
+| [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -95,6 +97,7 @@ Submissions from my leetcode
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
 | [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
+| [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -160,6 +163,7 @@ Submissions from my leetcode
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/1480-running-sum-of-1d-array) |
 | [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
+| [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -171,6 +175,7 @@ Submissions from my leetcode
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
 | [0234-palindrome-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0234-palindrome-linked-list) |
 | [0696-count-binary-substrings](https://github.com/ninawekunal/leetcode-submissions/tree/master/0696-count-binary-substrings) |
+| [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -287,4 +292,8 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0084-largest-rectangle-in-histogram) |
+## Greedy
+|  |
+| ------- |
+| [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 <!---LeetCode Topics End-->
