@@ -35,6 +35,7 @@ Submissions from my leetcode
 | [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
 | [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/ninawekunal/leetcode-submissions/tree/master/0907-sum-of-subarray-minimums) |
+| [0416-partition-equal-subset-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -251,6 +252,7 @@ Submissions from my leetcode
 | [0085-maximal-rectangle](https://github.com/ninawekunal/leetcode-submissions/tree/master/0085-maximal-rectangle) |
 | [0907-sum-of-subarray-minimums](https://github.com/ninawekunal/leetcode-submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [0926-flip-string-to-monotone-increasing](https://github.com/ninawekunal/leetcode-submissions/tree/master/0926-flip-string-to-monotone-increasing) |
+| [0416-partition-equal-subset-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -302,4 +304,12 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
