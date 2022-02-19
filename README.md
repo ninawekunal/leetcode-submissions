@@ -44,6 +44,7 @@ Submissions from my leetcode
 | [0003-longest-substring-without-repeating-characters](https://github.com/ninawekunal/leetcode-submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0692-top-k-frequent-words](https://github.com/ninawekunal/leetcode-submissions/tree/master/0692-top-k-frequent-words) |
 | [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
+| [0767-reorganize-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0767-reorganize-string) |
 ## String
 |  |
 | ------- |
@@ -56,6 +57,7 @@ Submissions from my leetcode
 | [0696-count-binary-substrings](https://github.com/ninawekunal/leetcode-submissions/tree/master/0696-count-binary-substrings) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/ninawekunal/leetcode-submissions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [0926-flip-string-to-monotone-increasing](https://github.com/ninawekunal/leetcode-submissions/tree/master/0926-flip-string-to-monotone-increasing) |
+| [0767-reorganize-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0767-reorganize-string) |
 ## Sliding Window
 |  |
 | ------- |
@@ -94,6 +96,7 @@ Submissions from my leetcode
 | [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
 | [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
 | [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
+| [0767-reorganize-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0767-reorganize-string) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -103,6 +106,7 @@ Submissions from my leetcode
 | [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
 | [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
 | [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
+| [0767-reorganize-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0767-reorganize-string) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -114,6 +118,7 @@ Submissions from my leetcode
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/ninawekunal/leetcode-submissions/tree/master/0692-top-k-frequent-words) |
 | [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
+| [0767-reorganize-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0767-reorganize-string) |
 ## Database
 |  |
 | ------- |
@@ -305,6 +310,7 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
+| [0767-reorganize-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0767-reorganize-string) |
 ## Knapsack Problem
 |  |
 | ------- |
