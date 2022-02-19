@@ -38,6 +38,7 @@ Submissions from my leetcode
 | [0416-partition-equal-subset-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0057-insert-interval](https://github.com/ninawekunal/leetcode-submissions/tree/master/0057-insert-interval) |
 | [0300-longest-increasing-subsequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0300-longest-increasing-subsequence) |
+| [0064-minimum-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0064-minimum-path-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -235,6 +236,7 @@ Submissions from my leetcode
 | [0085-maximal-rectangle](https://github.com/ninawekunal/leetcode-submissions/tree/master/0085-maximal-rectangle) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/ninawekunal/leetcode-submissions/tree/master/2125-number-of-laser-beams-in-a-bank) |
+| [0064-minimum-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0064-minimum-path-sum) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -262,6 +264,7 @@ Submissions from my leetcode
 | [0926-flip-string-to-monotone-increasing](https://github.com/ninawekunal/leetcode-submissions/tree/master/0926-flip-string-to-monotone-increasing) |
 | [0416-partition-equal-subset-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0300-longest-increasing-subsequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0300-longest-increasing-subsequence) |
+| [0064-minimum-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0064-minimum-path-sum) |
 ## Divide and Conquer
 |  |
 | ------- |
