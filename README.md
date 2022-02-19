@@ -37,6 +37,7 @@ Submissions from my leetcode
 | [0907-sum-of-subarray-minimums](https://github.com/ninawekunal/leetcode-submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [0416-partition-equal-subset-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0057-insert-interval](https://github.com/ninawekunal/leetcode-submissions/tree/master/0057-insert-interval) |
+| [0300-longest-increasing-subsequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0300-longest-increasing-subsequence) |
 ## Hash Table
 |  |
 | ------- |
@@ -196,6 +197,7 @@ Submissions from my leetcode
 | [0744-find-smallest-letter-greater-than-target](https://github.com/ninawekunal/leetcode-submissions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0540-single-element-in-a-sorted-array) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [0300-longest-increasing-subsequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0300-longest-increasing-subsequence) |
 ## Newton's Method
 |  |
 | ------- |
@@ -259,6 +261,7 @@ Submissions from my leetcode
 | [0907-sum-of-subarray-minimums](https://github.com/ninawekunal/leetcode-submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [0926-flip-string-to-monotone-increasing](https://github.com/ninawekunal/leetcode-submissions/tree/master/0926-flip-string-to-monotone-increasing) |
 | [0416-partition-equal-subset-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
+| [0300-longest-increasing-subsequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0300-longest-increasing-subsequence) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -319,4 +322,8 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
