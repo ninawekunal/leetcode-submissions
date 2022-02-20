@@ -291,6 +291,7 @@ Submissions from my leetcode
 | [0429-n-ary-tree-level-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0429-n-ary-tree-level-order-traversal) |
 | [0113-path-sum-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/ninawekunal/leetcode-submissions/tree/master/0257-binary-tree-paths) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0111-minimum-depth-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -298,6 +299,7 @@ Submissions from my leetcode
 | [0145-binary-tree-postorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0113-path-sum-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/ninawekunal/leetcode-submissions/tree/master/0257-binary-tree-paths) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0111-minimum-depth-of-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -310,11 +312,13 @@ Submissions from my leetcode
 | [0102-binary-tree-level-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0113-path-sum-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/ninawekunal/leetcode-submissions/tree/master/0257-binary-tree-paths) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0111-minimum-depth-of-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0429-n-ary-tree-level-order-traversal) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0111-minimum-depth-of-binary-tree) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
