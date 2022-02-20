@@ -47,6 +47,7 @@ Submissions from my leetcode
 | [0692-top-k-frequent-words](https://github.com/ninawekunal/leetcode-submissions/tree/master/0692-top-k-frequent-words) |
 | [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
 | [0767-reorganize-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0767-reorganize-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
 ## String
 |  |
 | ------- |
@@ -61,6 +62,7 @@ Submissions from my leetcode
 | [0926-flip-string-to-monotone-increasing](https://github.com/ninawekunal/leetcode-submissions/tree/master/0926-flip-string-to-monotone-increasing) |
 | [0767-reorganize-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0767-reorganize-string) |
 | [0257-binary-tree-paths](https://github.com/ninawekunal/leetcode-submissions/tree/master/0257-binary-tree-paths) |
+| [0387-first-unique-character-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
 ## Sliding Window
 |  |
 | ------- |
@@ -122,6 +124,7 @@ Submissions from my leetcode
 | [0692-top-k-frequent-words](https://github.com/ninawekunal/leetcode-submissions/tree/master/0692-top-k-frequent-words) |
 | [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
 | [0767-reorganize-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0767-reorganize-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
 ## Database
 |  |
 | ------- |
@@ -345,4 +348,8 @@ Submissions from my leetcode
 | ------- |
 | [0113-path-sum-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/ninawekunal/leetcode-submissions/tree/master/0257-binary-tree-paths) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
