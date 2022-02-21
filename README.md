@@ -295,6 +295,7 @@ Submissions from my leetcode
 | [0113-path-sum-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/ninawekunal/leetcode-submissions/tree/master/0257-binary-tree-paths) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -303,10 +304,12 @@ Submissions from my leetcode
 | [0113-path-sum-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/ninawekunal/leetcode-submissions/tree/master/0257-binary-tree-paths) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0501-find-mode-in-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0501-find-mode-in-binary-search-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Binary Tree
 |  |
 | ------- |
@@ -316,6 +319,7 @@ Submissions from my leetcode
 | [0113-path-sum-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/ninawekunal/leetcode-submissions/tree/master/0257-binary-tree-paths) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Breadth-First Search
 |  |
 | ------- |
