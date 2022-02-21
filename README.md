@@ -39,6 +39,7 @@ Submissions from my leetcode
 | [0057-insert-interval](https://github.com/ninawekunal/leetcode-submissions/tree/master/0057-insert-interval) |
 | [0300-longest-increasing-subsequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0300-longest-increasing-subsequence) |
 | [0064-minimum-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0064-minimum-path-sum) |
+| [0066-plus-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/0066-plus-one) |
 ## Hash Table
 |  |
 | ------- |
@@ -169,6 +170,7 @@ Submissions from my leetcode
 | [0007-reverse-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/0007-reverse-integer) |
 | [0189-rotate-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0189-rotate-array) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/ninawekunal/leetcode-submissions/tree/master/2125-number-of-laser-beams-in-a-bank) |
+| [0066-plus-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/0066-plus-one) |
 ## Bit Manipulation
 |  |
 | ------- |
