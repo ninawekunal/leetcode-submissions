@@ -82,6 +82,7 @@ Submissions from my leetcode
 | [0739-daily-temperatures](https://github.com/ninawekunal/leetcode-submissions/tree/master/0739-daily-temperatures) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0907-sum-of-subarray-minimums](https://github.com/ninawekunal/leetcode-submissions/tree/master/0907-sum-of-subarray-minimums) |
+| [0094-binary-tree-inorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0094-binary-tree-inorder-traversal) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -296,6 +297,7 @@ Submissions from my leetcode
 | [0257-binary-tree-paths](https://github.com/ninawekunal/leetcode-submissions/tree/master/0257-binary-tree-paths) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0094-binary-tree-inorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0094-binary-tree-inorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -305,6 +307,7 @@ Submissions from my leetcode
 | [0257-binary-tree-paths](https://github.com/ninawekunal/leetcode-submissions/tree/master/0257-binary-tree-paths) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0094-binary-tree-inorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0094-binary-tree-inorder-traversal) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -320,6 +323,7 @@ Submissions from my leetcode
 | [0257-binary-tree-paths](https://github.com/ninawekunal/leetcode-submissions/tree/master/0257-binary-tree-paths) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0094-binary-tree-inorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0094-binary-tree-inorder-traversal) |
 ## Breadth-First Search
 |  |
 | ------- |
