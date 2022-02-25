@@ -41,6 +41,7 @@ Submissions from my leetcode
 | [0064-minimum-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/0066-plus-one) |
 | [1428-leftmost-column-with-at-least-a-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/1428-leftmost-column-with-at-least-a-one) |
+| [0704-binary-search](https://github.com/ninawekunal/leetcode-submissions/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
 | ------- |
@@ -208,6 +209,7 @@ Submissions from my leetcode
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [0300-longest-increasing-subsequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0300-longest-increasing-subsequence) |
 | [1428-leftmost-column-with-at-least-a-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/1428-leftmost-column-with-at-least-a-one) |
+| [0704-binary-search](https://github.com/ninawekunal/leetcode-submissions/tree/master/0704-binary-search) |
 ## Newton's Method
 |  |
 | ------- |
