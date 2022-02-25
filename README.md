@@ -42,6 +42,7 @@ Submissions from my leetcode
 | [0066-plus-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/0066-plus-one) |
 | [1428-leftmost-column-with-at-least-a-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/1428-leftmost-column-with-at-least-a-one) |
 | [0704-binary-search](https://github.com/ninawekunal/leetcode-submissions/tree/master/0704-binary-search) |
+| [0702-search-in-a-sorted-array-of-unknown-size](https://github.com/ninawekunal/leetcode-submissions/tree/master/0702-search-in-a-sorted-array-of-unknown-size) |
 ## Hash Table
 |  |
 | ------- |
@@ -210,6 +211,7 @@ Submissions from my leetcode
 | [0300-longest-increasing-subsequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0300-longest-increasing-subsequence) |
 | [1428-leftmost-column-with-at-least-a-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/1428-leftmost-column-with-at-least-a-one) |
 | [0704-binary-search](https://github.com/ninawekunal/leetcode-submissions/tree/master/0704-binary-search) |
+| [0702-search-in-a-sorted-array-of-unknown-size](https://github.com/ninawekunal/leetcode-submissions/tree/master/0702-search-in-a-sorted-array-of-unknown-size) |
 ## Newton's Method
 |  |
 | ------- |
@@ -371,4 +373,5 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [1428-leftmost-column-with-at-least-a-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/1428-leftmost-column-with-at-least-a-one) |
+| [0702-search-in-a-sorted-array-of-unknown-size](https://github.com/ninawekunal/leetcode-submissions/tree/master/0702-search-in-a-sorted-array-of-unknown-size) |
 <!---LeetCode Topics End-->
