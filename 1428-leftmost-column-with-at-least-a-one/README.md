@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/leftmost-column-with-at-least-a-one">1428. Leftmost Column with at Least a One</a></h2><h3>Medium</h3><hr>

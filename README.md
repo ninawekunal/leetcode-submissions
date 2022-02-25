@@ -40,6 +40,7 @@ Submissions from my leetcode
 | [0300-longest-increasing-subsequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0300-longest-increasing-subsequence) |
 | [0064-minimum-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/0066-plus-one) |
+| [1428-leftmost-column-with-at-least-a-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/1428-leftmost-column-with-at-least-a-one) |
 ## Hash Table
 |  |
 | ------- |
@@ -206,6 +207,7 @@ Submissions from my leetcode
 | [0540-single-element-in-a-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0540-single-element-in-a-sorted-array) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [0300-longest-increasing-subsequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0300-longest-increasing-subsequence) |
+| [1428-leftmost-column-with-at-least-a-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/1428-leftmost-column-with-at-least-a-one) |
 ## Newton's Method
 |  |
 | ------- |
@@ -244,6 +246,7 @@ Submissions from my leetcode
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/ninawekunal/leetcode-submissions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [0064-minimum-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0064-minimum-path-sum) |
+| [1428-leftmost-column-with-at-least-a-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/1428-leftmost-column-with-at-least-a-one) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -362,4 +365,8 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
+## Interactive
+|  |
+| ------- |
+| [1428-leftmost-column-with-at-least-a-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/1428-leftmost-column-with-at-least-a-one) |
 <!---LeetCode Topics End-->
