@@ -43,6 +43,7 @@ Submissions from my leetcode
 | [1428-leftmost-column-with-at-least-a-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/1428-leftmost-column-with-at-least-a-one) |
 | [0704-binary-search](https://github.com/ninawekunal/leetcode-submissions/tree/master/0704-binary-search) |
 | [0702-search-in-a-sorted-array-of-unknown-size](https://github.com/ninawekunal/leetcode-submissions/tree/master/0702-search-in-a-sorted-array-of-unknown-size) |
+| [0283-move-zeroes](https://github.com/ninawekunal/leetcode-submissions/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
@@ -198,6 +199,7 @@ Submissions from my leetcode
 | [0234-palindrome-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0234-palindrome-linked-list) |
 | [0696-count-binary-substrings](https://github.com/ninawekunal/leetcode-submissions/tree/master/0696-count-binary-substrings) |
 | [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
+| [0283-move-zeroes](https://github.com/ninawekunal/leetcode-submissions/tree/master/0283-move-zeroes) |
 ## Binary Search
 |  |
 | ------- |
