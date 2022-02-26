@@ -202,6 +202,7 @@ Submissions from my leetcode
 | [0696-count-binary-substrings](https://github.com/ninawekunal/leetcode-submissions/tree/master/0696-count-binary-substrings) |
 | [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 | [0283-move-zeroes](https://github.com/ninawekunal/leetcode-submissions/tree/master/0283-move-zeroes) |
+| [0277-find-the-celebrity](https://github.com/ninawekunal/leetcode-submissions/tree/master/0277-find-the-celebrity) |
 ## Binary Search
 |  |
 | ------- |
@@ -381,4 +382,9 @@ Submissions from my leetcode
 | [1428-leftmost-column-with-at-least-a-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/1428-leftmost-column-with-at-least-a-one) |
 | [0702-search-in-a-sorted-array-of-unknown-size](https://github.com/ninawekunal/leetcode-submissions/tree/master/0702-search-in-a-sorted-array-of-unknown-size) |
 | [0278-first-bad-version](https://github.com/ninawekunal/leetcode-submissions/tree/master/0278-first-bad-version) |
+| [0277-find-the-celebrity](https://github.com/ninawekunal/leetcode-submissions/tree/master/0277-find-the-celebrity) |
+## Graph Theory
+|  |
+| ------- |
+| [0277-find-the-celebrity](https://github.com/ninawekunal/leetcode-submissions/tree/master/0277-find-the-celebrity) |
 <!---LeetCode Topics End-->
