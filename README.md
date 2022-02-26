@@ -214,6 +214,7 @@ Submissions from my leetcode
 | [1428-leftmost-column-with-at-least-a-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/1428-leftmost-column-with-at-least-a-one) |
 | [0704-binary-search](https://github.com/ninawekunal/leetcode-submissions/tree/master/0704-binary-search) |
 | [0702-search-in-a-sorted-array-of-unknown-size](https://github.com/ninawekunal/leetcode-submissions/tree/master/0702-search-in-a-sorted-array-of-unknown-size) |
+| [0278-first-bad-version](https://github.com/ninawekunal/leetcode-submissions/tree/master/0278-first-bad-version) |
 ## Newton's Method
 |  |
 | ------- |
@@ -376,4 +377,5 @@ Submissions from my leetcode
 | ------- |
 | [1428-leftmost-column-with-at-least-a-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/1428-leftmost-column-with-at-least-a-one) |
 | [0702-search-in-a-sorted-array-of-unknown-size](https://github.com/ninawekunal/leetcode-submissions/tree/master/0702-search-in-a-sorted-array-of-unknown-size) |
+| [0278-first-bad-version](https://github.com/ninawekunal/leetcode-submissions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
