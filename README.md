@@ -45,6 +45,7 @@ Submissions from my leetcode
 | [0702-search-in-a-sorted-array-of-unknown-size](https://github.com/ninawekunal/leetcode-submissions/tree/master/0702-search-in-a-sorted-array-of-unknown-size) |
 | [0283-move-zeroes](https://github.com/ninawekunal/leetcode-submissions/tree/master/0283-move-zeroes) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [0252-meeting-rooms](https://github.com/ninawekunal/leetcode-submissions/tree/master/0252-meeting-rooms) |
 ## Hash Table
 |  |
 | ------- |
@@ -110,6 +111,7 @@ Submissions from my leetcode
 | [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 | [0767-reorganize-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0767-reorganize-string) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [0252-meeting-rooms](https://github.com/ninawekunal/leetcode-submissions/tree/master/0252-meeting-rooms) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -387,4 +389,8 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0277-find-the-celebrity](https://github.com/ninawekunal/leetcode-submissions/tree/master/0277-find-the-celebrity) |
+## Quicksort
+|  |
+| ------- |
+| [0252-meeting-rooms](https://github.com/ninawekunal/leetcode-submissions/tree/master/0252-meeting-rooms) |
 <!---LeetCode Topics End-->
