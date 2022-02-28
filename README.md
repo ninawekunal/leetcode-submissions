@@ -46,6 +46,7 @@ Submissions from my leetcode
 | [0283-move-zeroes](https://github.com/ninawekunal/leetcode-submissions/tree/master/0283-move-zeroes) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [0252-meeting-rooms](https://github.com/ninawekunal/leetcode-submissions/tree/master/0252-meeting-rooms) |
+| [0896-monotonic-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0896-monotonic-array) |
 ## Hash Table
 |  |
 | ------- |
