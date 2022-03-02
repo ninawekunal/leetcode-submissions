@@ -73,6 +73,7 @@ Submissions from my leetcode
 | [0767-reorganize-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0767-reorganize-string) |
 | [0257-binary-tree-paths](https://github.com/ninawekunal/leetcode-submissions/tree/master/0257-binary-tree-paths) |
 | [0387-first-unique-character-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
+| [0067-add-binary](https://github.com/ninawekunal/leetcode-submissions/tree/master/0067-add-binary) |
 ## Sliding Window
 |  |
 | ------- |
@@ -184,12 +185,14 @@ Submissions from my leetcode
 | [0189-rotate-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0189-rotate-array) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/ninawekunal/leetcode-submissions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [0066-plus-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/ninawekunal/leetcode-submissions/tree/master/0067-add-binary) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/ninawekunal/leetcode-submissions/tree/master/0231-power-of-two) |
 | [0832-flipping-an-image](https://github.com/ninawekunal/leetcode-submissions/tree/master/0832-flipping-an-image) |
 | [0136-single-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0136-single-number) |
+| [0067-add-binary](https://github.com/ninawekunal/leetcode-submissions/tree/master/0067-add-binary) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -237,6 +240,7 @@ Submissions from my leetcode
 | [0258-add-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/0258-add-digits) |
 | [0832-flipping-an-image](https://github.com/ninawekunal/leetcode-submissions/tree/master/0832-flipping-an-image) |
 | [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
+| [0067-add-binary](https://github.com/ninawekunal/leetcode-submissions/tree/master/0067-add-binary) |
 ## Number Theory
 |  |
 | ------- |
