@@ -161,6 +161,7 @@ Submissions from my leetcode
 | [0237-delete-node-in-a-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0237-delete-node-in-a-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/1019-next-greater-node-in-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0234-palindrome-linked-list) |
+| [0206-reverse-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
 | ------- |
@@ -168,6 +169,7 @@ Submissions from my leetcode
 | [0231-power-of-two](https://github.com/ninawekunal/leetcode-submissions/tree/master/0231-power-of-two) |
 | [0021-merge-two-sorted-lists](https://github.com/ninawekunal/leetcode-submissions/tree/master/0021-merge-two-sorted-lists) |
 | [0234-palindrome-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0234-palindrome-linked-list) |
+| [0206-reverse-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0206-reverse-linked-list) |
 ## Math
 |  |
 | ------- |
