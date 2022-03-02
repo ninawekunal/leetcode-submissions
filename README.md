@@ -323,6 +323,7 @@ Submissions from my leetcode
 | [0111-minimum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0094-binary-tree-inorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0404-sum-of-left-leaves](https://github.com/ninawekunal/leetcode-submissions/tree/master/0404-sum-of-left-leaves) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -333,6 +334,7 @@ Submissions from my leetcode
 | [0111-minimum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0094-binary-tree-inorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0404-sum-of-left-leaves](https://github.com/ninawekunal/leetcode-submissions/tree/master/0404-sum-of-left-leaves) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -349,12 +351,14 @@ Submissions from my leetcode
 | [0111-minimum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0094-binary-tree-inorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0404-sum-of-left-leaves](https://github.com/ninawekunal/leetcode-submissions/tree/master/0404-sum-of-left-leaves) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0429-n-ary-tree-level-order-traversal) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0404-sum-of-left-leaves](https://github.com/ninawekunal/leetcode-submissions/tree/master/0404-sum-of-left-leaves) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
