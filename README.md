@@ -49,6 +49,7 @@ Submissions from my leetcode
 | [0896-monotonic-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0896-monotonic-array) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0011-container-with-most-water](https://github.com/ninawekunal/leetcode-submissions/tree/master/0011-container-with-most-water) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ninawekunal/leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Hash Table
 |  |
 | ------- |
@@ -217,6 +218,7 @@ Submissions from my leetcode
 | [0283-move-zeroes](https://github.com/ninawekunal/leetcode-submissions/tree/master/0283-move-zeroes) |
 | [0277-find-the-celebrity](https://github.com/ninawekunal/leetcode-submissions/tree/master/0277-find-the-celebrity) |
 | [0011-container-with-most-water](https://github.com/ninawekunal/leetcode-submissions/tree/master/0011-container-with-most-water) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ninawekunal/leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Binary Search
 |  |
 | ------- |
@@ -233,6 +235,7 @@ Submissions from my leetcode
 | [0702-search-in-a-sorted-array-of-unknown-size](https://github.com/ninawekunal/leetcode-submissions/tree/master/0702-search-in-a-sorted-array-of-unknown-size) |
 | [0278-first-bad-version](https://github.com/ninawekunal/leetcode-submissions/tree/master/0278-first-bad-version) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ninawekunal/leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Newton's Method
 |  |
 | ------- |
