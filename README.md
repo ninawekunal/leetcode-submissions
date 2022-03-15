@@ -51,6 +51,7 @@ Submissions from my leetcode
 | [0011-container-with-most-water](https://github.com/ninawekunal/leetcode-submissions/tree/master/0011-container-with-most-water) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ninawekunal/leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1099-two-sum-less-than-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/1099-two-sum-less-than-k) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -241,6 +242,7 @@ Submissions from my leetcode
 | [2089-find-target-indices-after-sorting-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ninawekunal/leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1099-two-sum-less-than-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/1099-two-sum-less-than-k) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Newton's Method
 |  |
 | ------- |
@@ -433,4 +435,8 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/ninawekunal/leetcode-submissions/tree/master/0173-binary-search-tree-iterator) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
