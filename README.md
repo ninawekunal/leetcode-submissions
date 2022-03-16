@@ -53,6 +53,7 @@ Submissions from my leetcode
 | [1099-two-sum-less-than-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/1099-two-sum-less-than-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1487-making-file-names-unique](https://github.com/ninawekunal/leetcode-submissions/tree/master/1487-making-file-names-unique) |
+| [0014-longest-common-prefix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0014-longest-common-prefix) |
 ## Hash Table
 |  |
 | ------- |
@@ -83,6 +84,7 @@ Submissions from my leetcode
 | [0884-uncommon-words-from-two-sentences](https://github.com/ninawekunal/leetcode-submissions/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1487-making-file-names-unique](https://github.com/ninawekunal/leetcode-submissions/tree/master/1487-making-file-names-unique) |
 | [1507-reformat-date](https://github.com/ninawekunal/leetcode-submissions/tree/master/1507-reformat-date) |
+| [0014-longest-common-prefix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0014-longest-common-prefix) |
 ## Sliding Window
 |  |
 | ------- |
@@ -112,6 +114,7 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/ninawekunal/leetcode-submissions/tree/master/0692-top-k-frequent-words) |
+| [0014-longest-common-prefix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0014-longest-common-prefix) |
 ## Sorting
 |  |
 | ------- |
