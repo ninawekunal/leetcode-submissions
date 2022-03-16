@@ -82,6 +82,7 @@ Submissions from my leetcode
 | [0067-add-binary](https://github.com/ninawekunal/leetcode-submissions/tree/master/0067-add-binary) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/ninawekunal/leetcode-submissions/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1487-making-file-names-unique](https://github.com/ninawekunal/leetcode-submissions/tree/master/1487-making-file-names-unique) |
+| [1507-reformat-date](https://github.com/ninawekunal/leetcode-submissions/tree/master/1507-reformat-date) |
 ## Sliding Window
 |  |
 | ------- |
