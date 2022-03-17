@@ -69,6 +69,7 @@ Submissions from my leetcode
 | [1487-making-file-names-unique](https://github.com/ninawekunal/leetcode-submissions/tree/master/1487-making-file-names-unique) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ninawekunal/leetcode-submissions/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [0697-degree-of-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0697-degree-of-an-array) |
+| [1805-number-of-different-integers-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/1805-number-of-different-integers-in-a-string) |
 ## String
 |  |
 | ------- |
@@ -90,6 +91,7 @@ Submissions from my leetcode
 | [1507-reformat-date](https://github.com/ninawekunal/leetcode-submissions/tree/master/1507-reformat-date) |
 | [0014-longest-common-prefix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0014-longest-common-prefix) |
 | [0443-string-compression](https://github.com/ninawekunal/leetcode-submissions/tree/master/0443-string-compression) |
+| [1805-number-of-different-integers-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/1805-number-of-different-integers-in-a-string) |
 ## Sliding Window
 |  |
 | ------- |
