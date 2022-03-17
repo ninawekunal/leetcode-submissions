@@ -55,6 +55,7 @@ Submissions from my leetcode
 | [1487-making-file-names-unique](https://github.com/ninawekunal/leetcode-submissions/tree/master/1487-making-file-names-unique) |
 | [0014-longest-common-prefix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0014-longest-common-prefix) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ninawekunal/leetcode-submissions/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
+| [0697-degree-of-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0697-degree-of-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -67,6 +68,7 @@ Submissions from my leetcode
 | [0884-uncommon-words-from-two-sentences](https://github.com/ninawekunal/leetcode-submissions/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1487-making-file-names-unique](https://github.com/ninawekunal/leetcode-submissions/tree/master/1487-making-file-names-unique) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ninawekunal/leetcode-submissions/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
+| [0697-degree-of-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0697-degree-of-an-array) |
 ## String
 |  |
 | ------- |
