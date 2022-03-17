@@ -87,6 +87,7 @@ Submissions from my leetcode
 | [1487-making-file-names-unique](https://github.com/ninawekunal/leetcode-submissions/tree/master/1487-making-file-names-unique) |
 | [1507-reformat-date](https://github.com/ninawekunal/leetcode-submissions/tree/master/1507-reformat-date) |
 | [0014-longest-common-prefix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0014-longest-common-prefix) |
+| [0443-string-compression](https://github.com/ninawekunal/leetcode-submissions/tree/master/0443-string-compression) |
 ## Sliding Window
 |  |
 | ------- |
@@ -235,6 +236,7 @@ Submissions from my leetcode
 | [0011-container-with-most-water](https://github.com/ninawekunal/leetcode-submissions/tree/master/0011-container-with-most-water) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ninawekunal/leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1099-two-sum-less-than-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/1099-two-sum-less-than-k) |
+| [0443-string-compression](https://github.com/ninawekunal/leetcode-submissions/tree/master/0443-string-compression) |
 ## Binary Search
 |  |
 | ------- |
