@@ -56,6 +56,7 @@ Submissions from my leetcode
 | [0014-longest-common-prefix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0014-longest-common-prefix) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ninawekunal/leetcode-submissions/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [0697-degree-of-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0697-degree-of-an-array) |
+| [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/ninawekunal/leetcode-submissions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 ## Hash Table
 |  |
 | ------- |
@@ -138,6 +139,7 @@ Submissions from my leetcode
 | [0252-meeting-rooms](https://github.com/ninawekunal/leetcode-submissions/tree/master/0252-meeting-rooms) |
 | [1099-two-sum-less-than-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/1099-two-sum-less-than-k) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ninawekunal/leetcode-submissions/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
+| [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/ninawekunal/leetcode-submissions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -413,6 +415,7 @@ Submissions from my leetcode
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0011-container-with-most-water](https://github.com/ninawekunal/leetcode-submissions/tree/master/0011-container-with-most-water) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ninawekunal/leetcode-submissions/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
+| [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/ninawekunal/leetcode-submissions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 ## Knapsack Problem
 |  |
 | ------- |
