@@ -368,6 +368,7 @@ Submissions from my leetcode
 | [0404-sum-of-left-leaves](https://github.com/ninawekunal/leetcode-submissions/tree/master/0404-sum-of-left-leaves) |
 | [0199-binary-tree-right-side-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/0199-binary-tree-right-side-view) |
 | [0173-binary-search-tree-iterator](https://github.com/ninawekunal/leetcode-submissions/tree/master/0173-binary-search-tree-iterator) |
+| [0285-inorder-successor-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0285-inorder-successor-in-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -380,12 +381,14 @@ Submissions from my leetcode
 | [0094-binary-tree-inorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0404-sum-of-left-leaves](https://github.com/ninawekunal/leetcode-submissions/tree/master/0404-sum-of-left-leaves) |
 | [0199-binary-tree-right-side-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/0199-binary-tree-right-side-view) |
+| [0285-inorder-successor-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0285-inorder-successor-in-bst) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0501-find-mode-in-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0173-binary-search-tree-iterator](https://github.com/ninawekunal/leetcode-submissions/tree/master/0173-binary-search-tree-iterator) |
+| [0285-inorder-successor-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0285-inorder-successor-in-bst) |
 ## Binary Tree
 |  |
 | ------- |
@@ -400,6 +403,7 @@ Submissions from my leetcode
 | [0404-sum-of-left-leaves](https://github.com/ninawekunal/leetcode-submissions/tree/master/0404-sum-of-left-leaves) |
 | [0199-binary-tree-right-side-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/0199-binary-tree-right-side-view) |
 | [0173-binary-search-tree-iterator](https://github.com/ninawekunal/leetcode-submissions/tree/master/0173-binary-search-tree-iterator) |
+| [0285-inorder-successor-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0285-inorder-successor-in-bst) |
 ## Breadth-First Search
 |  |
 | ------- |
