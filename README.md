@@ -93,6 +93,7 @@ Submissions from my leetcode
 | [0014-longest-common-prefix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0014-longest-common-prefix) |
 | [0443-string-compression](https://github.com/ninawekunal/leetcode-submissions/tree/master/0443-string-compression) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/1805-number-of-different-integers-in-a-string) |
+| [0005-longest-palindromic-substring](https://github.com/ninawekunal/leetcode-submissions/tree/master/0005-longest-palindromic-substring) |
 ## Sliding Window
 |  |
 | ------- |
@@ -244,6 +245,7 @@ Submissions from my leetcode
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ninawekunal/leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1099-two-sum-less-than-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/1099-two-sum-less-than-k) |
 | [0443-string-compression](https://github.com/ninawekunal/leetcode-submissions/tree/master/0443-string-compression) |
+| [0005-longest-palindromic-substring](https://github.com/ninawekunal/leetcode-submissions/tree/master/0005-longest-palindromic-substring) |
 ## Binary Search
 |  |
 | ------- |
@@ -334,6 +336,7 @@ Submissions from my leetcode
 | [0064-minimum-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0064-minimum-path-sum) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0070-climbing-stairs](https://github.com/ninawekunal/leetcode-submissions/tree/master/0070-climbing-stairs) |
+| [0005-longest-palindromic-substring](https://github.com/ninawekunal/leetcode-submissions/tree/master/0005-longest-palindromic-substring) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -466,4 +469,8 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/ninawekunal/leetcode-submissions/tree/master/0070-climbing-stairs) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/ninawekunal/leetcode-submissions/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
