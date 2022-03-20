@@ -71,6 +71,7 @@ Submissions from my leetcode
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ninawekunal/leetcode-submissions/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [0697-degree-of-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0697-degree-of-an-array) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/1805-number-of-different-integers-in-a-string) |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0314-binary-tree-vertical-order-traversal) |
 ## String
 |  |
 | ------- |
@@ -141,6 +142,7 @@ Submissions from my leetcode
 | [1099-two-sum-less-than-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/1099-two-sum-less-than-k) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ninawekunal/leetcode-submissions/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/ninawekunal/leetcode-submissions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0314-binary-tree-vertical-order-traversal) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -371,6 +373,7 @@ Submissions from my leetcode
 | [0199-binary-tree-right-side-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/0199-binary-tree-right-side-view) |
 | [0173-binary-search-tree-iterator](https://github.com/ninawekunal/leetcode-submissions/tree/master/0173-binary-search-tree-iterator) |
 | [0285-inorder-successor-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0285-inorder-successor-in-bst) |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0314-binary-tree-vertical-order-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -384,6 +387,7 @@ Submissions from my leetcode
 | [0404-sum-of-left-leaves](https://github.com/ninawekunal/leetcode-submissions/tree/master/0404-sum-of-left-leaves) |
 | [0199-binary-tree-right-side-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/0199-binary-tree-right-side-view) |
 | [0285-inorder-successor-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0285-inorder-successor-in-bst) |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0314-binary-tree-vertical-order-traversal) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -406,6 +410,7 @@ Submissions from my leetcode
 | [0199-binary-tree-right-side-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/0199-binary-tree-right-side-view) |
 | [0173-binary-search-tree-iterator](https://github.com/ninawekunal/leetcode-submissions/tree/master/0173-binary-search-tree-iterator) |
 | [0285-inorder-successor-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0285-inorder-successor-in-bst) |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0314-binary-tree-vertical-order-traversal) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -414,6 +419,7 @@ Submissions from my leetcode
 | [0111-minimum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/ninawekunal/leetcode-submissions/tree/master/0404-sum-of-left-leaves) |
 | [0199-binary-tree-right-side-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/0199-binary-tree-right-side-view) |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0314-binary-tree-vertical-order-traversal) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
