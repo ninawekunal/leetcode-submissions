@@ -72,6 +72,7 @@ Submissions from my leetcode
 | [0697-degree-of-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0697-degree-of-an-array) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/1805-number-of-different-integers-in-a-string) |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0314-binary-tree-vertical-order-traversal) |
+| [0160-intersection-of-two-linked-lists](https://github.com/ninawekunal/leetcode-submissions/tree/master/0160-intersection-of-two-linked-lists) |
 ## String
 |  |
 | ------- |
@@ -193,6 +194,7 @@ Submissions from my leetcode
 | [1019-next-greater-node-in-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/1019-next-greater-node-in-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0234-palindrome-linked-list) |
 | [0206-reverse-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0206-reverse-linked-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/ninawekunal/leetcode-submissions/tree/master/0160-intersection-of-two-linked-lists) |
 ## Recursion
 |  |
 | ------- |
@@ -249,6 +251,7 @@ Submissions from my leetcode
 | [1099-two-sum-less-than-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/1099-two-sum-less-than-k) |
 | [0443-string-compression](https://github.com/ninawekunal/leetcode-submissions/tree/master/0443-string-compression) |
 | [0005-longest-palindromic-substring](https://github.com/ninawekunal/leetcode-submissions/tree/master/0005-longest-palindromic-substring) |
+| [0160-intersection-of-two-linked-lists](https://github.com/ninawekunal/leetcode-submissions/tree/master/0160-intersection-of-two-linked-lists) |
 ## Binary Search
 |  |
 | ------- |
