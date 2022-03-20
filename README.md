@@ -221,6 +221,7 @@ Submissions from my leetcode
 | [0832-flipping-an-image](https://github.com/ninawekunal/leetcode-submissions/tree/master/0832-flipping-an-image) |
 | [0136-single-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0136-single-number) |
 | [0067-add-binary](https://github.com/ninawekunal/leetcode-submissions/tree/master/0067-add-binary) |
+| [0338-counting-bits](https://github.com/ninawekunal/leetcode-submissions/tree/master/0338-counting-bits) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -337,6 +338,7 @@ Submissions from my leetcode
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0070-climbing-stairs](https://github.com/ninawekunal/leetcode-submissions/tree/master/0070-climbing-stairs) |
 | [0005-longest-palindromic-substring](https://github.com/ninawekunal/leetcode-submissions/tree/master/0005-longest-palindromic-substring) |
+| [0338-counting-bits](https://github.com/ninawekunal/leetcode-submissions/tree/master/0338-counting-bits) |
 ## Divide and Conquer
 |  |
 | ------- |
