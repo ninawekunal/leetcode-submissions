@@ -399,6 +399,7 @@ Submissions from my leetcode
 | [0314-binary-tree-vertical-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0314-binary-tree-vertical-order-traversal) |
 | [0426-convert-binary-search-tree-to-sorted-doubly-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0426-convert-binary-search-tree-to-sorted-doubly-linked-list) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -415,6 +416,7 @@ Submissions from my leetcode
 | [0314-binary-tree-vertical-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0314-binary-tree-vertical-order-traversal) |
 | [0426-convert-binary-search-tree-to-sorted-doubly-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0426-convert-binary-search-tree-to-sorted-doubly-linked-list) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -423,6 +425,7 @@ Submissions from my leetcode
 | [0173-binary-search-tree-iterator](https://github.com/ninawekunal/leetcode-submissions/tree/master/0173-binary-search-tree-iterator) |
 | [0285-inorder-successor-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0285-inorder-successor-in-bst) |
 | [0426-convert-binary-search-tree-to-sorted-doubly-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0426-convert-binary-search-tree-to-sorted-doubly-linked-list) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -441,6 +444,7 @@ Submissions from my leetcode
 | [0314-binary-tree-vertical-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0314-binary-tree-vertical-order-traversal) |
 | [0426-convert-binary-search-tree-to-sorted-doubly-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0426-convert-binary-search-tree-to-sorted-doubly-linked-list) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -536,8 +540,10 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 ## Lowest Common Ancestor
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 <!---LeetCode Topics End-->
