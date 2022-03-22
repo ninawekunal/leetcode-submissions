@@ -97,6 +97,7 @@ Submissions from my leetcode
 | [0443-string-compression](https://github.com/ninawekunal/leetcode-submissions/tree/master/0443-string-compression) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/1805-number-of-different-integers-in-a-string) |
 | [0005-longest-palindromic-substring](https://github.com/ninawekunal/leetcode-submissions/tree/master/0005-longest-palindromic-substring) |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/ninawekunal/leetcode-submissions/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 ## Sliding Window
 |  |
 | ------- |
@@ -119,6 +120,7 @@ Submissions from my leetcode
 | [0094-binary-tree-inorder-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/ninawekunal/leetcode-submissions/tree/master/0173-binary-search-tree-iterator) |
 | [0426-convert-binary-search-tree-to-sorted-doubly-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0426-convert-binary-search-tree-to-sorted-doubly-linked-list) |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/ninawekunal/leetcode-submissions/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
