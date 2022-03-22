@@ -403,6 +403,7 @@ Submissions from my leetcode
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1650-lowest-common-ancestor-of-a-binary-tree-iii) |
+| [0938-range-sum-of-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0938-range-sum-of-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -420,6 +421,7 @@ Submissions from my leetcode
 | [0426-convert-binary-search-tree-to-sorted-doubly-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0426-convert-binary-search-tree-to-sorted-doubly-linked-list) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0938-range-sum-of-bst) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -429,6 +431,7 @@ Submissions from my leetcode
 | [0285-inorder-successor-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0285-inorder-successor-in-bst) |
 | [0426-convert-binary-search-tree-to-sorted-doubly-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0426-convert-binary-search-tree-to-sorted-doubly-linked-list) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0938-range-sum-of-bst) |
 ## Binary Tree
 |  |
 | ------- |
@@ -449,6 +452,7 @@ Submissions from my leetcode
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1650-lowest-common-ancestor-of-a-binary-tree-iii) |
+| [0938-range-sum-of-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0938-range-sum-of-bst) |
 ## Breadth-First Search
 |  |
 | ------- |
