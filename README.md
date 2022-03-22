@@ -59,6 +59,7 @@ Submissions from my leetcode
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/ninawekunal/leetcode-submissions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [0523-continuous-subarray-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0523-continuous-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
 ## Hash Table
 |  |
 | ------- |
@@ -76,6 +77,7 @@ Submissions from my leetcode
 | [0314-binary-tree-vertical-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0314-binary-tree-vertical-order-traversal) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ninawekunal/leetcode-submissions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0523-continuous-subarray-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0523-continuous-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
 ## String
 |  |
 | ------- |
@@ -246,6 +248,7 @@ Submissions from my leetcode
 | [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
 | [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 | [0523-continuous-subarray-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0523-continuous-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
 ## Two Pointers
 |  |
 | ------- |
