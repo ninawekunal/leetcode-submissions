@@ -60,6 +60,7 @@ Submissions from my leetcode
 | [1091-shortest-path-in-binary-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [0523-continuous-subarray-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
+| [0162-find-peak-element](https://github.com/ninawekunal/leetcode-submissions/tree/master/0162-find-peak-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -292,6 +293,7 @@ Submissions from my leetcode
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ninawekunal/leetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1099-two-sum-less-than-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/1099-two-sum-less-than-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0162-find-peak-element](https://github.com/ninawekunal/leetcode-submissions/tree/master/0162-find-peak-element) |
 ## Newton's Method
 |  |
 | ------- |
