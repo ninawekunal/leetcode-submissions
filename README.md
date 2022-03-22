@@ -58,6 +58,7 @@ Submissions from my leetcode
 | [0697-degree-of-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0697-degree-of-an-array) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/ninawekunal/leetcode-submissions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1091-shortest-path-in-binary-matrix) |
+| [0523-continuous-subarray-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0523-continuous-subarray-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -74,6 +75,7 @@ Submissions from my leetcode
 | [1805-number-of-different-integers-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/1805-number-of-different-integers-in-a-string) |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0314-binary-tree-vertical-order-traversal) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ninawekunal/leetcode-submissions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0523-continuous-subarray-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0523-continuous-subarray-sum) |
 ## String
 |  |
 | ------- |
@@ -225,6 +227,7 @@ Submissions from my leetcode
 | [0067-add-binary](https://github.com/ninawekunal/leetcode-submissions/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/ninawekunal/leetcode-submissions/tree/master/0070-climbing-stairs) |
 | [0050-powx-n](https://github.com/ninawekunal/leetcode-submissions/tree/master/0050-powx-n) |
+| [0523-continuous-subarray-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0523-continuous-subarray-sum) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -239,6 +242,7 @@ Submissions from my leetcode
 | [1480-running-sum-of-1d-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/1480-running-sum-of-1d-array) |
 | [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
 | [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
+| [0523-continuous-subarray-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0523-continuous-subarray-sum) |
 ## Two Pointers
 |  |
 | ------- |
@@ -505,4 +509,8 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0426-convert-binary-search-tree-to-sorted-doubly-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0426-convert-binary-search-tree-to-sorted-doubly-linked-list) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
