@@ -415,6 +415,7 @@ Submissions from my leetcode
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1650-lowest-common-ancestor-of-a-binary-tree-iii) |
 | [0938-range-sum-of-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0938-range-sum-of-bst) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0700-search-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -444,6 +445,7 @@ Submissions from my leetcode
 | [0426-convert-binary-search-tree-to-sorted-doubly-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0426-convert-binary-search-tree-to-sorted-doubly-linked-list) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0938-range-sum-of-bst) |
+| [0700-search-in-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0700-search-in-a-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -466,6 +468,7 @@ Submissions from my leetcode
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1650-lowest-common-ancestor-of-a-binary-tree-iii) |
 | [0938-range-sum-of-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0938-range-sum-of-bst) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0700-search-in-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
