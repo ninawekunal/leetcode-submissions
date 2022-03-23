@@ -91,6 +91,7 @@ Submissions from my leetcode
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1570-dot-product-of-two-sparse-vectors](https://github.com/ninawekunal/leetcode-submissions/tree/master/1570-dot-product-of-two-sparse-vectors) |
 | [1165-single-row-keyboard](https://github.com/ninawekunal/leetcode-submissions/tree/master/1165-single-row-keyboard) |
+| [0791-custom-sort-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0791-custom-sort-string) |
 ## String
 |  |
 | ------- |
@@ -119,6 +120,7 @@ Submissions from my leetcode
 | [0408-valid-word-abbreviation](https://github.com/ninawekunal/leetcode-submissions/tree/master/0408-valid-word-abbreviation) |
 | [0415-add-strings](https://github.com/ninawekunal/leetcode-submissions/tree/master/0415-add-strings) |
 | [1165-single-row-keyboard](https://github.com/ninawekunal/leetcode-submissions/tree/master/1165-single-row-keyboard) |
+| [0791-custom-sort-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0791-custom-sort-string) |
 ## Sliding Window
 |  |
 | ------- |
@@ -174,6 +176,7 @@ Submissions from my leetcode
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0056-merge-intervals](https://github.com/ninawekunal/leetcode-submissions/tree/master/0056-merge-intervals) |
 | [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
+| [0791-custom-sort-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0791-custom-sort-string) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
