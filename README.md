@@ -254,6 +254,7 @@ Submissions from my leetcode
 | [0528-random-pick-with-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
 | [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [0415-add-strings](https://github.com/ninawekunal/leetcode-submissions/tree/master/0415-add-strings) |
+| [0670-maximum-swap](https://github.com/ninawekunal/leetcode-submissions/tree/master/0670-maximum-swap) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -510,6 +511,7 @@ Submissions from my leetcode
 | [0011-container-with-most-water](https://github.com/ninawekunal/leetcode-submissions/tree/master/0011-container-with-most-water) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ninawekunal/leetcode-submissions/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/ninawekunal/leetcode-submissions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
+| [0670-maximum-swap](https://github.com/ninawekunal/leetcode-submissions/tree/master/0670-maximum-swap) |
 ## Knapsack Problem
 |  |
 | ------- |
