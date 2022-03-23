@@ -107,6 +107,7 @@ Submissions from my leetcode
 | [0005-longest-palindromic-substring](https://github.com/ninawekunal/leetcode-submissions/tree/master/0005-longest-palindromic-substring) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/ninawekunal/leetcode-submissions/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [0227-basic-calculator-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0227-basic-calculator-ii) |
+| [0408-valid-word-abbreviation](https://github.com/ninawekunal/leetcode-submissions/tree/master/0408-valid-word-abbreviation) |
 ## Sliding Window
 |  |
 | ------- |
@@ -277,6 +278,7 @@ Submissions from my leetcode
 | [0005-longest-palindromic-substring](https://github.com/ninawekunal/leetcode-submissions/tree/master/0005-longest-palindromic-substring) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ninawekunal/leetcode-submissions/tree/master/0160-intersection-of-two-linked-lists) |
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1650-lowest-common-ancestor-of-a-binary-tree-iii) |
+| [0408-valid-word-abbreviation](https://github.com/ninawekunal/leetcode-submissions/tree/master/0408-valid-word-abbreviation) |
 ## Binary Search
 |  |
 | ------- |
