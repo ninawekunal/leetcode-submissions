@@ -61,6 +61,7 @@ Submissions from my leetcode
 | [0523-continuous-subarray-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0162-find-peak-element](https://github.com/ninawekunal/leetcode-submissions/tree/master/0162-find-peak-element) |
+| [0528-random-pick-with-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
 ## Hash Table
 |  |
 | ------- |
@@ -237,6 +238,7 @@ Submissions from my leetcode
 | [0523-continuous-subarray-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0523-continuous-subarray-sum) |
 | [0227-basic-calculator-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0227-basic-calculator-ii) |
 | [0398-random-pick-index](https://github.com/ninawekunal/leetcode-submissions/tree/master/0398-random-pick-index) |
+| [0528-random-pick-with-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -253,6 +255,7 @@ Submissions from my leetcode
 | [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 | [0523-continuous-subarray-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
+| [0528-random-pick-with-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
 ## Two Pointers
 |  |
 | ------- |
@@ -294,6 +297,7 @@ Submissions from my leetcode
 | [1099-two-sum-less-than-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/1099-two-sum-less-than-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0162-find-peak-element](https://github.com/ninawekunal/leetcode-submissions/tree/master/0162-find-peak-element) |
+| [0528-random-pick-with-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
 ## Newton's Method
 |  |
 | ------- |
@@ -546,6 +550,7 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0398-random-pick-index](https://github.com/ninawekunal/leetcode-submissions/tree/master/0398-random-pick-index) |
+| [0528-random-pick-with-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
 ## Binary Lifting
 |  |
 | ------- |
