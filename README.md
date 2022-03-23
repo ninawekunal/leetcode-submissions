@@ -62,6 +62,7 @@ Submissions from my leetcode
 | [0560-subarray-sum-equals-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0162-find-peak-element](https://github.com/ninawekunal/leetcode-submissions/tree/master/0162-find-peak-element) |
 | [0528-random-pick-with-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
+| [1762-buildings-with-an-ocean-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/1762-buildings-with-an-ocean-view) |
 ## Hash Table
 |  |
 | ------- |
@@ -133,6 +134,7 @@ Submissions from my leetcode
 | [0426-convert-binary-search-tree-to-sorted-doubly-linked-list](https://github.com/ninawekunal/leetcode-submissions/tree/master/0426-convert-binary-search-tree-to-sorted-doubly-linked-list) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/ninawekunal/leetcode-submissions/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [0227-basic-calculator-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0227-basic-calculator-ii) |
+| [1762-buildings-with-an-ocean-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/1762-buildings-with-an-ocean-view) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -353,6 +355,7 @@ Submissions from my leetcode
 | [0739-daily-temperatures](https://github.com/ninawekunal/leetcode-submissions/tree/master/0739-daily-temperatures) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0907-sum-of-subarray-minimums](https://github.com/ninawekunal/leetcode-submissions/tree/master/0907-sum-of-subarray-minimums) |
+| [1762-buildings-with-an-ocean-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/1762-buildings-with-an-ocean-view) |
 ## Design
 |  |
 | ------- |
