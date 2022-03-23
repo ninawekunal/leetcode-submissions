@@ -65,6 +65,7 @@ Submissions from my leetcode
 | [1762-buildings-with-an-ocean-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/1762-buildings-with-an-ocean-view) |
 | [1570-dot-product-of-two-sparse-vectors](https://github.com/ninawekunal/leetcode-submissions/tree/master/1570-dot-product-of-two-sparse-vectors) |
 | [0056-merge-intervals](https://github.com/ninawekunal/leetcode-submissions/tree/master/0056-merge-intervals) |
+| [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 ## Hash Table
 |  |
 | ------- |
@@ -167,6 +168,7 @@ Submissions from my leetcode
 | [0314-binary-tree-vertical-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0314-binary-tree-vertical-order-traversal) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0056-merge-intervals](https://github.com/ninawekunal/leetcode-submissions/tree/master/0056-merge-intervals) |
+| [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -177,6 +179,7 @@ Submissions from my leetcode
 | [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
 | [0253-meeting-rooms-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0253-meeting-rooms-ii) |
 | [0767-reorganize-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0767-reorganize-string) |
+| [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -248,6 +251,7 @@ Submissions from my leetcode
 | [0227-basic-calculator-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0227-basic-calculator-ii) |
 | [0398-random-pick-index](https://github.com/ninawekunal/leetcode-submissions/tree/master/0398-random-pick-index) |
 | [0528-random-pick-with-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
+| [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -389,6 +393,7 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 ## Merge Sort
 |  |
 | ------- |
@@ -588,4 +593,16 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [1570-dot-product-of-two-sparse-vectors](https://github.com/ninawekunal/leetcode-submissions/tree/master/1570-dot-product-of-two-sparse-vectors) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
+## Quickselect
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
