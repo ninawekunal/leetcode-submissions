@@ -82,6 +82,7 @@ Submissions from my leetcode
 | [0560-subarray-sum-equals-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0398-random-pick-index](https://github.com/ninawekunal/leetcode-submissions/tree/master/0398-random-pick-index) |
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1650-lowest-common-ancestor-of-a-binary-tree-iii) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## String
 |  |
 | ------- |
@@ -159,6 +160,7 @@ Submissions from my leetcode
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ninawekunal/leetcode-submissions/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/ninawekunal/leetcode-submissions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0314-binary-tree-vertical-order-traversal) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -412,6 +414,7 @@ Submissions from my leetcode
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1650-lowest-common-ancestor-of-a-binary-tree-iii) |
 | [0938-range-sum-of-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0938-range-sum-of-bst) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -430,6 +433,7 @@ Submissions from my leetcode
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0938-range-sum-of-bst) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -461,6 +465,7 @@ Submissions from my leetcode
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1650-lowest-common-ancestor-of-a-binary-tree-iii) |
 | [0938-range-sum-of-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0938-range-sum-of-bst) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -471,6 +476,7 @@ Submissions from my leetcode
 | [0199-binary-tree-right-side-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/0199-binary-tree-right-side-view) |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0314-binary-tree-vertical-order-traversal) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1091-shortest-path-in-binary-matrix) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
