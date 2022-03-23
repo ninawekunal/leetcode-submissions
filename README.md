@@ -66,6 +66,7 @@ Submissions from my leetcode
 | [1570-dot-product-of-two-sparse-vectors](https://github.com/ninawekunal/leetcode-submissions/tree/master/1570-dot-product-of-two-sparse-vectors) |
 | [0056-merge-intervals](https://github.com/ninawekunal/leetcode-submissions/tree/master/0056-merge-intervals) |
 | [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
+| [0827-making-a-large-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0827-making-a-large-island) |
 ## Hash Table
 |  |
 | ------- |
@@ -360,6 +361,7 @@ Submissions from my leetcode
 | [0064-minimum-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0064-minimum-path-sum) |
 | [1428-leftmost-column-with-at-least-a-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/1428-leftmost-column-with-at-least-a-one) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1091-shortest-path-in-binary-matrix) |
+| [0827-making-a-large-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0827-making-a-large-island) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -455,6 +457,7 @@ Submissions from my leetcode
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0938-range-sum-of-bst) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0827-making-a-large-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0827-making-a-large-island) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -500,6 +503,7 @@ Submissions from my leetcode
 | [0314-binary-tree-vertical-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0314-binary-tree-vertical-order-traversal) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0827-making-a-large-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0827-making-a-large-island) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -612,4 +616,8 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
+## Union-Find
+|  |
+| ------- |
+| [0827-making-a-large-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0827-making-a-large-island) |
 <!---LeetCode Topics End-->
