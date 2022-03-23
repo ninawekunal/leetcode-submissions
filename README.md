@@ -63,6 +63,7 @@ Submissions from my leetcode
 | [0162-find-peak-element](https://github.com/ninawekunal/leetcode-submissions/tree/master/0162-find-peak-element) |
 | [0528-random-pick-with-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
 | [1762-buildings-with-an-ocean-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/1762-buildings-with-an-ocean-view) |
+| [1570-dot-product-of-two-sparse-vectors](https://github.com/ninawekunal/leetcode-submissions/tree/master/1570-dot-product-of-two-sparse-vectors) |
 ## Hash Table
 |  |
 | ------- |
@@ -84,6 +85,7 @@ Submissions from my leetcode
 | [0398-random-pick-index](https://github.com/ninawekunal/leetcode-submissions/tree/master/0398-random-pick-index) |
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1650-lowest-common-ancestor-of-a-binary-tree-iii) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1570-dot-product-of-two-sparse-vectors](https://github.com/ninawekunal/leetcode-submissions/tree/master/1570-dot-product-of-two-sparse-vectors) |
 ## String
 |  |
 | ------- |
@@ -283,6 +285,7 @@ Submissions from my leetcode
 | [0160-intersection-of-two-linked-lists](https://github.com/ninawekunal/leetcode-submissions/tree/master/0160-intersection-of-two-linked-lists) |
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1650-lowest-common-ancestor-of-a-binary-tree-iii) |
 | [0408-valid-word-abbreviation](https://github.com/ninawekunal/leetcode-submissions/tree/master/0408-valid-word-abbreviation) |
+| [1570-dot-product-of-two-sparse-vectors](https://github.com/ninawekunal/leetcode-submissions/tree/master/1570-dot-product-of-two-sparse-vectors) |
 ## Binary Search
 |  |
 | ------- |
@@ -362,6 +365,7 @@ Submissions from my leetcode
 | [0901-online-stock-span](https://github.com/ninawekunal/leetcode-submissions/tree/master/0901-online-stock-span) |
 | [0155-min-stack](https://github.com/ninawekunal/leetcode-submissions/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/ninawekunal/leetcode-submissions/tree/master/0173-binary-search-tree-iterator) |
+| [1570-dot-product-of-two-sparse-vectors](https://github.com/ninawekunal/leetcode-submissions/tree/master/1570-dot-product-of-two-sparse-vectors) |
 ## Data Stream
 |  |
 | ------- |
@@ -577,4 +581,8 @@ Submissions from my leetcode
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [1650-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1650-lowest-common-ancestor-of-a-binary-tree-iii) |
+## Linear Algebra
+|  |
+| ------- |
+| [1570-dot-product-of-two-sparse-vectors](https://github.com/ninawekunal/leetcode-submissions/tree/master/1570-dot-product-of-two-sparse-vectors) |
 <!---LeetCode Topics End-->
