@@ -67,6 +67,7 @@ Submissions from my leetcode
 | [0056-merge-intervals](https://github.com/ninawekunal/leetcode-submissions/tree/master/0056-merge-intervals) |
 | [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [0827-making-a-large-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0827-making-a-large-island) |
+| [0498-diagonal-traverse](https://github.com/ninawekunal/leetcode-submissions/tree/master/0498-diagonal-traverse) |
 ## Hash Table
 |  |
 | ------- |
@@ -331,6 +332,7 @@ Submissions from my leetcode
 | [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
 | [0067-add-binary](https://github.com/ninawekunal/leetcode-submissions/tree/master/0067-add-binary) |
 | [0415-add-strings](https://github.com/ninawekunal/leetcode-submissions/tree/master/0415-add-strings) |
+| [0498-diagonal-traverse](https://github.com/ninawekunal/leetcode-submissions/tree/master/0498-diagonal-traverse) |
 ## Number Theory
 |  |
 | ------- |
@@ -362,6 +364,7 @@ Submissions from my leetcode
 | [1428-leftmost-column-with-at-least-a-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/1428-leftmost-column-with-at-least-a-one) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [0827-making-a-large-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0827-making-a-large-island) |
+| [0498-diagonal-traverse](https://github.com/ninawekunal/leetcode-submissions/tree/master/0498-diagonal-traverse) |
 ## Monotonic Stack
 |  |
 | ------- |
