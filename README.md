@@ -64,6 +64,7 @@ Submissions from my leetcode
 | [0528-random-pick-with-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
 | [1762-buildings-with-an-ocean-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/1762-buildings-with-an-ocean-view) |
 | [1570-dot-product-of-two-sparse-vectors](https://github.com/ninawekunal/leetcode-submissions/tree/master/1570-dot-product-of-two-sparse-vectors) |
+| [0056-merge-intervals](https://github.com/ninawekunal/leetcode-submissions/tree/master/0056-merge-intervals) |
 ## Hash Table
 |  |
 | ------- |
@@ -165,6 +166,7 @@ Submissions from my leetcode
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/ninawekunal/leetcode-submissions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [0314-binary-tree-vertical-order-traversal](https://github.com/ninawekunal/leetcode-submissions/tree/master/0314-binary-tree-vertical-order-traversal) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0056-merge-intervals](https://github.com/ninawekunal/leetcode-submissions/tree/master/0056-merge-intervals) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -536,6 +538,7 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0252-meeting-rooms](https://github.com/ninawekunal/leetcode-submissions/tree/master/0252-meeting-rooms) |
+| [0056-merge-intervals](https://github.com/ninawekunal/leetcode-submissions/tree/master/0056-merge-intervals) |
 ## Iterator
 |  |
 | ------- |
