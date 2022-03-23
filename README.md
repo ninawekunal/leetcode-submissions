@@ -114,6 +114,7 @@ Submissions from my leetcode
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/ninawekunal/leetcode-submissions/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [0227-basic-calculator-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0227-basic-calculator-ii) |
 | [0408-valid-word-abbreviation](https://github.com/ninawekunal/leetcode-submissions/tree/master/0408-valid-word-abbreviation) |
+| [0415-add-strings](https://github.com/ninawekunal/leetcode-submissions/tree/master/0415-add-strings) |
 ## Sliding Window
 |  |
 | ------- |
@@ -252,6 +253,7 @@ Submissions from my leetcode
 | [0398-random-pick-index](https://github.com/ninawekunal/leetcode-submissions/tree/master/0398-random-pick-index) |
 | [0528-random-pick-with-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
 | [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
+| [0415-add-strings](https://github.com/ninawekunal/leetcode-submissions/tree/master/0415-add-strings) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -324,6 +326,7 @@ Submissions from my leetcode
 | [0832-flipping-an-image](https://github.com/ninawekunal/leetcode-submissions/tree/master/0832-flipping-an-image) |
 | [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
 | [0067-add-binary](https://github.com/ninawekunal/leetcode-submissions/tree/master/0067-add-binary) |
+| [0415-add-strings](https://github.com/ninawekunal/leetcode-submissions/tree/master/0415-add-strings) |
 ## Number Theory
 |  |
 | ------- |
