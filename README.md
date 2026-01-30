@@ -68,6 +68,7 @@ Submissions from my leetcode
 | [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [0827-making-a-large-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0827-making-a-large-island) |
 | [0498-diagonal-traverse](https://github.com/ninawekunal/leetcode-submissions/tree/master/0498-diagonal-traverse) |
+| [0217-contains-duplicate](https://github.com/ninawekunal/leetcode-submissions/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
 | ------- |
@@ -92,6 +93,7 @@ Submissions from my leetcode
 | [1570-dot-product-of-two-sparse-vectors](https://github.com/ninawekunal/leetcode-submissions/tree/master/1570-dot-product-of-two-sparse-vectors) |
 | [1165-single-row-keyboard](https://github.com/ninawekunal/leetcode-submissions/tree/master/1165-single-row-keyboard) |
 | [0791-custom-sort-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0791-custom-sort-string) |
+| [0217-contains-duplicate](https://github.com/ninawekunal/leetcode-submissions/tree/master/0217-contains-duplicate) |
 ## String
 |  |
 | ------- |
@@ -177,6 +179,7 @@ Submissions from my leetcode
 | [0056-merge-intervals](https://github.com/ninawekunal/leetcode-submissions/tree/master/0056-merge-intervals) |
 | [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [0791-custom-sort-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0791-custom-sort-string) |
+| [0217-contains-duplicate](https://github.com/ninawekunal/leetcode-submissions/tree/master/0217-contains-duplicate) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
