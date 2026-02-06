@@ -130,6 +130,7 @@ Submissions from my leetcode
 | [0791-custom-sort-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0791-custom-sort-string) |
 | [0344-reverse-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0344-reverse-string) |
 | [0071-simplify-path](https://github.com/ninawekunal/leetcode-submissions/tree/master/0071-simplify-path) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Sliding Window
 |  |
 | ------- |
@@ -157,6 +158,7 @@ Submissions from my leetcode
 | [1762-buildings-with-an-ocean-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/1762-buildings-with-an-ocean-view) |
 | [0496-next-greater-element-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 | [0071-simplify-path](https://github.com/ninawekunal/leetcode-submissions/tree/master/0071-simplify-path) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
 | ------- |
