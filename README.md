@@ -71,6 +71,7 @@ Submissions from my leetcode
 | [0217-contains-duplicate](https://github.com/ninawekunal/leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0128-longest-consecutive-sequence) |
+| [0496-next-greater-element-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -97,6 +98,7 @@ Submissions from my leetcode
 | [0791-custom-sort-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0791-custom-sort-string) |
 | [0217-contains-duplicate](https://github.com/ninawekunal/leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0128-longest-consecutive-sequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0128-longest-consecutive-sequence) |
+| [0496-next-greater-element-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 ## String
 |  |
 | ------- |
@@ -152,6 +154,7 @@ Submissions from my leetcode
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/ninawekunal/leetcode-submissions/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [0227-basic-calculator-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0227-basic-calculator-ii) |
 | [1762-buildings-with-an-ocean-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/1762-buildings-with-an-ocean-view) |
+| [0496-next-greater-element-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -389,6 +392,7 @@ Submissions from my leetcode
 | [0084-largest-rectangle-in-histogram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0907-sum-of-subarray-minimums](https://github.com/ninawekunal/leetcode-submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [1762-buildings-with-an-ocean-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/1762-buildings-with-an-ocean-view) |
+| [0496-next-greater-element-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 ## Design
 |  |
 | ------- |
