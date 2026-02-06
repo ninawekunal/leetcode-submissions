@@ -129,6 +129,7 @@ Submissions from my leetcode
 | [1165-single-row-keyboard](https://github.com/ninawekunal/leetcode-submissions/tree/master/1165-single-row-keyboard) |
 | [0791-custom-sort-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0791-custom-sort-string) |
 | [0344-reverse-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0344-reverse-string) |
+| [0071-simplify-path](https://github.com/ninawekunal/leetcode-submissions/tree/master/0071-simplify-path) |
 ## Sliding Window
 |  |
 | ------- |
@@ -155,6 +156,7 @@ Submissions from my leetcode
 | [0227-basic-calculator-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0227-basic-calculator-ii) |
 | [1762-buildings-with-an-ocean-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/1762-buildings-with-an-ocean-view) |
 | [0496-next-greater-element-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0496-next-greater-element-i) |
+| [0071-simplify-path](https://github.com/ninawekunal/leetcode-submissions/tree/master/0071-simplify-path) |
 ## Bracket Sequences
 |  |
 | ------- |
