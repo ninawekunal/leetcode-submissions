@@ -73,6 +73,7 @@ Submissions from my leetcode
 | [0128-longest-consecutive-sequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0496-next-greater-element-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 | [0035-search-insert-position](https://github.com/ninawekunal/leetcode-submissions/tree/master/0035-search-insert-position) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -343,6 +344,7 @@ Submissions from my leetcode
 | [0528-random-pick-with-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
 | [0374-guess-number-higher-or-lower](https://github.com/ninawekunal/leetcode-submissions/tree/master/0374-guess-number-higher-or-lower) |
 | [0035-search-insert-position](https://github.com/ninawekunal/leetcode-submissions/tree/master/0035-search-insert-position) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 ## Newton's Method
 |  |
 | ------- |
