@@ -72,6 +72,7 @@ Submissions from my leetcode
 | [0977-squares-of-a-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0496-next-greater-element-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0496-next-greater-element-i) |
+| [0035-search-insert-position](https://github.com/ninawekunal/leetcode-submissions/tree/master/0035-search-insert-position) |
 ## Hash Table
 |  |
 | ------- |
@@ -341,6 +342,7 @@ Submissions from my leetcode
 | [0162-find-peak-element](https://github.com/ninawekunal/leetcode-submissions/tree/master/0162-find-peak-element) |
 | [0528-random-pick-with-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
 | [0374-guess-number-higher-or-lower](https://github.com/ninawekunal/leetcode-submissions/tree/master/0374-guess-number-higher-or-lower) |
+| [0035-search-insert-position](https://github.com/ninawekunal/leetcode-submissions/tree/master/0035-search-insert-position) |
 ## Newton's Method
 |  |
 | ------- |
