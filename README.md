@@ -340,6 +340,7 @@ Submissions from my leetcode
 | [0852-peak-index-in-a-mountain-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0162-find-peak-element](https://github.com/ninawekunal/leetcode-submissions/tree/master/0162-find-peak-element) |
 | [0528-random-pick-with-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
+| [0374-guess-number-higher-or-lower](https://github.com/ninawekunal/leetcode-submissions/tree/master/0374-guess-number-higher-or-lower) |
 ## Newton's Method
 |  |
 | ------- |
@@ -574,6 +575,7 @@ Submissions from my leetcode
 | [0702-search-in-a-sorted-array-of-unknown-size](https://github.com/ninawekunal/leetcode-submissions/tree/master/0702-search-in-a-sorted-array-of-unknown-size) |
 | [0278-first-bad-version](https://github.com/ninawekunal/leetcode-submissions/tree/master/0278-first-bad-version) |
 | [0277-find-the-celebrity](https://github.com/ninawekunal/leetcode-submissions/tree/master/0277-find-the-celebrity) |
+| [0374-guess-number-higher-or-lower](https://github.com/ninawekunal/leetcode-submissions/tree/master/0374-guess-number-higher-or-lower) |
 ## Graph Theory
 |  |
 | ------- |
