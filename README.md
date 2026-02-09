@@ -74,6 +74,7 @@ Submissions from my leetcode
 | [0496-next-greater-element-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 | [0035-search-insert-position](https://github.com/ninawekunal/leetcode-submissions/tree/master/0035-search-insert-position) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0033-search-in-rotated-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0033-search-in-rotated-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -345,6 +346,7 @@ Submissions from my leetcode
 | [0374-guess-number-higher-or-lower](https://github.com/ninawekunal/leetcode-submissions/tree/master/0374-guess-number-higher-or-lower) |
 | [0035-search-insert-position](https://github.com/ninawekunal/leetcode-submissions/tree/master/0035-search-insert-position) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0033-search-in-rotated-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0033-search-in-rotated-sorted-array) |
 ## Newton's Method
 |  |
 | ------- |
