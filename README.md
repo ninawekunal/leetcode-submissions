@@ -135,6 +135,7 @@ Submissions from my leetcode
 | [0344-reverse-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0344-reverse-string) |
 | [0071-simplify-path](https://github.com/ninawekunal/leetcode-submissions/tree/master/0071-simplify-path) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [0125-valid-palindrome](https://github.com/ninawekunal/leetcode-submissions/tree/master/0125-valid-palindrome) |
 ## Sliding Window
 |  |
 | ------- |
@@ -323,6 +324,7 @@ Submissions from my leetcode
 | [1570-dot-product-of-two-sparse-vectors](https://github.com/ninawekunal/leetcode-submissions/tree/master/1570-dot-product-of-two-sparse-vectors) |
 | [0344-reverse-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0977-squares-of-a-sorted-array) |
+| [0125-valid-palindrome](https://github.com/ninawekunal/leetcode-submissions/tree/master/0125-valid-palindrome) |
 ## Binary Search
 |  |
 | ------- |
