@@ -76,6 +76,7 @@ Submissions from my leetcode
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Hash Table
 |  |
 | ------- |
@@ -103,6 +104,7 @@ Submissions from my leetcode
 | [0217-contains-duplicate](https://github.com/ninawekunal/leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0128-longest-consecutive-sequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0496-next-greater-element-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0496-next-greater-element-i) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0974-subarray-sums-divisible-by-k) |
 ## String
 |  |
 | ------- |
@@ -299,6 +301,7 @@ Submissions from my leetcode
 | [0523-continuous-subarray-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0528-random-pick-with-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/0528-random-pick-with-weight) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Two Pointers
 |  |
 | ------- |
