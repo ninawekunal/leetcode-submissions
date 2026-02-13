@@ -77,6 +77,7 @@ Submissions from my leetcode
 | [0033-search-in-rotated-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0200-number-of-islands](https://github.com/ninawekunal/leetcode-submissions/tree/master/0200-number-of-islands) |
 ## Hash Table
 |  |
 | ------- |
@@ -399,6 +400,7 @@ Submissions from my leetcode
 | [1091-shortest-path-in-binary-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [0827-making-a-large-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0827-making-a-large-island) |
 | [0498-diagonal-traverse](https://github.com/ninawekunal/leetcode-submissions/tree/master/0498-diagonal-traverse) |
+| [0200-number-of-islands](https://github.com/ninawekunal/leetcode-submissions/tree/master/0200-number-of-islands) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -506,6 +508,7 @@ Submissions from my leetcode
 | [0112-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0112-path-sum) |
 | [0098-validate-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0098-validate-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0543-diameter-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/ninawekunal/leetcode-submissions/tree/master/0200-number-of-islands) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -561,6 +564,7 @@ Submissions from my leetcode
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/ninawekunal/leetcode-submissions/tree/master/0200-number-of-islands) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -679,6 +683,7 @@ Submissions from my leetcode
 | ------- |
 | [0827-making-a-large-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0827-making-a-large-island) |
 | [0128-longest-consecutive-sequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/ninawekunal/leetcode-submissions/tree/master/0200-number-of-islands) |
 ## DP on Trees
 |  |
 | ------- |
