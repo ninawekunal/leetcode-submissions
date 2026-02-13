@@ -480,6 +480,7 @@ Submissions from my leetcode
 | [0104-maximum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0112-path-sum) |
 | [0098-validate-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0098-validate-binary-search-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -504,6 +505,7 @@ Submissions from my leetcode
 | [0104-maximum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0112-path-sum) |
 | [0098-validate-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0098-validate-binary-search-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -543,6 +545,7 @@ Submissions from my leetcode
 | [0104-maximum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0112-path-sum) |
 | [0098-validate-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0098-validate-binary-search-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -676,4 +679,8 @@ Submissions from my leetcode
 | ------- |
 | [0827-making-a-large-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0827-making-a-large-island) |
 | [0128-longest-consecutive-sequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0128-longest-consecutive-sequence) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
