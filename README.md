@@ -478,6 +478,7 @@ Submissions from my leetcode
 | [0700-search-in-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0700-search-in-a-binary-search-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0112-path-sum) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -500,6 +501,7 @@ Submissions from my leetcode
 | [0827-making-a-large-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0827-making-a-large-island) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0112-path-sum) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -536,6 +538,7 @@ Submissions from my leetcode
 | [0700-search-in-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0700-search-in-a-binary-search-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0112-path-sum) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -550,6 +553,7 @@ Submissions from my leetcode
 | [0827-making-a-large-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0827-making-a-large-island) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0112-path-sum) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
