@@ -79,6 +79,7 @@ Submissions from my leetcode
 | [0974-subarray-sums-divisible-by-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0200-number-of-islands](https://github.com/ninawekunal/leetcode-submissions/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0695-max-area-of-island) |
+| [0994-rotting-oranges](https://github.com/ninawekunal/leetcode-submissions/tree/master/0994-rotting-oranges) |
 ## Hash Table
 |  |
 | ------- |
@@ -403,6 +404,7 @@ Submissions from my leetcode
 | [0498-diagonal-traverse](https://github.com/ninawekunal/leetcode-submissions/tree/master/0498-diagonal-traverse) |
 | [0200-number-of-islands](https://github.com/ninawekunal/leetcode-submissions/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0695-max-area-of-island) |
+| [0994-rotting-oranges](https://github.com/ninawekunal/leetcode-submissions/tree/master/0994-rotting-oranges) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -569,6 +571,7 @@ Submissions from my leetcode
 | [0112-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/ninawekunal/leetcode-submissions/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0695-max-area-of-island) |
+| [0994-rotting-oranges](https://github.com/ninawekunal/leetcode-submissions/tree/master/0994-rotting-oranges) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
