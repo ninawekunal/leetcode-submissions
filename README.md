@@ -109,6 +109,7 @@ Submissions from my leetcode
 | [0128-longest-consecutive-sequence](https://github.com/ninawekunal/leetcode-submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0496-next-greater-element-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0242-valid-anagram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0242-valid-anagram) |
 ## String
 |  |
 | ------- |
@@ -143,6 +144,7 @@ Submissions from my leetcode
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [0125-valid-palindrome](https://github.com/ninawekunal/leetcode-submissions/tree/master/0125-valid-palindrome) |
 | [0038-count-and-say](https://github.com/ninawekunal/leetcode-submissions/tree/master/0038-count-and-say) |
+| [0242-valid-anagram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0242-valid-anagram) |
 ## Sliding Window
 |  |
 | ------- |
@@ -204,6 +206,7 @@ Submissions from my leetcode
 | [0791-custom-sort-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0791-custom-sort-string) |
 | [0217-contains-duplicate](https://github.com/ninawekunal/leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0977-squares-of-a-sorted-array) |
+| [0242-valid-anagram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0242-valid-anagram) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
