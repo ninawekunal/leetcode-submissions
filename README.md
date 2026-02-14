@@ -142,6 +142,7 @@ Submissions from my leetcode
 | [0071-simplify-path](https://github.com/ninawekunal/leetcode-submissions/tree/master/0071-simplify-path) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [0125-valid-palindrome](https://github.com/ninawekunal/leetcode-submissions/tree/master/0125-valid-palindrome) |
+| [0038-count-and-say](https://github.com/ninawekunal/leetcode-submissions/tree/master/0038-count-and-say) |
 ## Sliding Window
 |  |
 | ------- |
