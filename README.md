@@ -294,6 +294,7 @@ Submissions from my leetcode
 | [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [0415-add-strings](https://github.com/ninawekunal/leetcode-submissions/tree/master/0415-add-strings) |
 | [0670-maximum-swap](https://github.com/ninawekunal/leetcode-submissions/tree/master/0670-maximum-swap) |
+| [0009-palindrome-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0009-palindrome-number) |
 ## Bit Manipulation
 |  |
 | ------- |
