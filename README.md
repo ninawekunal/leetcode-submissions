@@ -81,6 +81,7 @@ Submissions from my leetcode
 | [0695-max-area-of-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/ninawekunal/leetcode-submissions/tree/master/0994-rotting-oranges) |
 | [0724-find-pivot-index](https://github.com/ninawekunal/leetcode-submissions/tree/master/0724-find-pivot-index) |
+| [0643-maximum-average-subarray-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0643-maximum-average-subarray-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -150,6 +151,7 @@ Submissions from my leetcode
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ninawekunal/leetcode-submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
+| [0643-maximum-average-subarray-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0643-maximum-average-subarray-i) |
 ## Stack
 |  |
 | ------- |
