@@ -111,6 +111,7 @@ Submissions from my leetcode
 | [0496-next-greater-element-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0242-valid-anagram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0242-valid-anagram) |
+| [0013-roman-to-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/0013-roman-to-integer) |
 ## String
 |  |
 | ------- |
@@ -146,6 +147,7 @@ Submissions from my leetcode
 | [0125-valid-palindrome](https://github.com/ninawekunal/leetcode-submissions/tree/master/0125-valid-palindrome) |
 | [0038-count-and-say](https://github.com/ninawekunal/leetcode-submissions/tree/master/0038-count-and-say) |
 | [0242-valid-anagram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0242-valid-anagram) |
+| [0013-roman-to-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/0013-roman-to-integer) |
 ## Sliding Window
 |  |
 | ------- |
@@ -295,6 +297,7 @@ Submissions from my leetcode
 | [0415-add-strings](https://github.com/ninawekunal/leetcode-submissions/tree/master/0415-add-strings) |
 | [0670-maximum-swap](https://github.com/ninawekunal/leetcode-submissions/tree/master/0670-maximum-swap) |
 | [0009-palindrome-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/0013-roman-to-integer) |
 ## Bit Manipulation
 |  |
 | ------- |
