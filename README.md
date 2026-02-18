@@ -82,6 +82,7 @@ Submissions from my leetcode
 | [0994-rotting-oranges](https://github.com/ninawekunal/leetcode-submissions/tree/master/0994-rotting-oranges) |
 | [0724-find-pivot-index](https://github.com/ninawekunal/leetcode-submissions/tree/master/0724-find-pivot-index) |
 | [0643-maximum-average-subarray-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0643-maximum-average-subarray-i) |
+| [0053-maximum-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0053-maximum-subarray) |
 ## Hash Table
 |  |
 | ------- |
@@ -453,11 +454,13 @@ Submissions from my leetcode
 | [0070-climbing-stairs](https://github.com/ninawekunal/leetcode-submissions/tree/master/0070-climbing-stairs) |
 | [0005-longest-palindromic-substring](https://github.com/ninawekunal/leetcode-submissions/tree/master/0005-longest-palindromic-substring) |
 | [0338-counting-bits](https://github.com/ninawekunal/leetcode-submissions/tree/master/0338-counting-bits) |
+| [0053-maximum-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0053-maximum-subarray) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
+| [0053-maximum-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0053-maximum-subarray) |
 ## Merge Sort
 |  |
 | ------- |
