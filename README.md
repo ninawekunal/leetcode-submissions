@@ -83,6 +83,7 @@ Submissions from my leetcode
 | [0724-find-pivot-index](https://github.com/ninawekunal/leetcode-submissions/tree/master/0724-find-pivot-index) |
 | [0643-maximum-average-subarray-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0643-maximum-average-subarray-i) |
 | [0053-maximum-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0152-maximum-product-subarray) |
 ## Hash Table
 |  |
 | ------- |
@@ -455,6 +456,7 @@ Submissions from my leetcode
 | [0005-longest-palindromic-substring](https://github.com/ninawekunal/leetcode-submissions/tree/master/0005-longest-palindromic-substring) |
 | [0338-counting-bits](https://github.com/ninawekunal/leetcode-submissions/tree/master/0338-counting-bits) |
 | [0053-maximum-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0152-maximum-product-subarray) |
 ## Divide and Conquer
 |  |
 | ------- |
