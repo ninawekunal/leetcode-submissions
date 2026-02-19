@@ -85,6 +85,7 @@ Submissions from my leetcode
 | [0053-maximum-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0152-maximum-product-subarray) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ninawekunal/leetcode-submissions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/ninawekunal/leetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Hash Table
 |  |
 | ------- |
@@ -460,6 +461,7 @@ Submissions from my leetcode
 | [0338-counting-bits](https://github.com/ninawekunal/leetcode-submissions/tree/master/0338-counting-bits) |
 | [0053-maximum-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0152-maximum-product-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/ninawekunal/leetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Divide and Conquer
 |  |
 | ------- |
