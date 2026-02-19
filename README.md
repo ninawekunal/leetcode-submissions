@@ -86,6 +86,7 @@ Submissions from my leetcode
 | [0152-maximum-product-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0152-maximum-product-subarray) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ninawekunal/leetcode-submissions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ninawekunal/leetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -349,6 +350,7 @@ Submissions from my leetcode
 | [0344-reverse-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [0125-valid-palindrome](https://github.com/ninawekunal/leetcode-submissions/tree/master/0125-valid-palindrome) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 ## Binary Search
 |  |
 | ------- |
