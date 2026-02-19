@@ -515,6 +515,7 @@ Submissions from my leetcode
 | [0112-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0112-path-sum) |
 | [0098-validate-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0098-validate-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0543-diameter-of-binary-tree) |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0530-minimum-absolute-difference-in-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -542,6 +543,7 @@ Submissions from my leetcode
 | [0543-diameter-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0543-diameter-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/ninawekunal/leetcode-submissions/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0695-max-area-of-island) |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0530-minimum-absolute-difference-in-bst) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -554,6 +556,7 @@ Submissions from my leetcode
 | [0938-range-sum-of-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0938-range-sum-of-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0098-validate-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0098-validate-binary-search-tree) |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0530-minimum-absolute-difference-in-bst) |
 ## Binary Tree
 |  |
 | ------- |
@@ -582,6 +585,7 @@ Submissions from my leetcode
 | [0112-path-sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0112-path-sum) |
 | [0098-validate-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0098-validate-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0543-diameter-of-binary-tree) |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0530-minimum-absolute-difference-in-bst) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -600,6 +604,7 @@ Submissions from my leetcode
 | [0200-number-of-islands](https://github.com/ninawekunal/leetcode-submissions/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/ninawekunal/leetcode-submissions/tree/master/0994-rotting-oranges) |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0530-minimum-absolute-difference-in-bst) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
