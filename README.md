@@ -87,6 +87,7 @@ Submissions from my leetcode
 | [0628-maximum-product-of-three-numbers](https://github.com/ninawekunal/leetcode-submissions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ninawekunal/leetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0049-group-anagrams](https://github.com/ninawekunal/leetcode-submissions/tree/master/0049-group-anagrams) |
 ## Hash Table
 |  |
 | ------- |
@@ -117,6 +118,7 @@ Submissions from my leetcode
 | [0974-subarray-sums-divisible-by-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0242-valid-anagram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0242-valid-anagram) |
 | [0013-roman-to-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/ninawekunal/leetcode-submissions/tree/master/0049-group-anagrams) |
 ## String
 |  |
 | ------- |
@@ -153,6 +155,7 @@ Submissions from my leetcode
 | [0038-count-and-say](https://github.com/ninawekunal/leetcode-submissions/tree/master/0038-count-and-say) |
 | [0242-valid-anagram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0242-valid-anagram) |
 | [0013-roman-to-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/ninawekunal/leetcode-submissions/tree/master/0049-group-anagrams) |
 ## Sliding Window
 |  |
 | ------- |
@@ -217,6 +220,7 @@ Submissions from my leetcode
 | [0977-squares-of-a-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [0242-valid-anagram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0242-valid-anagram) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ninawekunal/leetcode-submissions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0049-group-anagrams](https://github.com/ninawekunal/leetcode-submissions/tree/master/0049-group-anagrams) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
