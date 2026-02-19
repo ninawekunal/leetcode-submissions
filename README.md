@@ -84,6 +84,7 @@ Submissions from my leetcode
 | [0643-maximum-average-subarray-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0643-maximum-average-subarray-i) |
 | [0053-maximum-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0152-maximum-product-subarray) |
+| [0628-maximum-product-of-three-numbers](https://github.com/ninawekunal/leetcode-submissions/tree/master/0628-maximum-product-of-three-numbers) |
 ## Hash Table
 |  |
 | ------- |
@@ -213,6 +214,7 @@ Submissions from my leetcode
 | [0217-contains-duplicate](https://github.com/ninawekunal/leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [0242-valid-anagram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0242-valid-anagram) |
+| [0628-maximum-product-of-three-numbers](https://github.com/ninawekunal/leetcode-submissions/tree/master/0628-maximum-product-of-three-numbers) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -300,6 +302,7 @@ Submissions from my leetcode
 | [0670-maximum-swap](https://github.com/ninawekunal/leetcode-submissions/tree/master/0670-maximum-swap) |
 | [0009-palindrome-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/0013-roman-to-integer) |
+| [0628-maximum-product-of-three-numbers](https://github.com/ninawekunal/leetcode-submissions/tree/master/0628-maximum-product-of-three-numbers) |
 ## Bit Manipulation
 |  |
 | ------- |
