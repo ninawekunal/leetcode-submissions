@@ -93,6 +93,7 @@ Submissions from my leetcode
 | [0347-top-k-frequent-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [0238-product-of-array-except-self](https://github.com/ninawekunal/leetcode-submissions/tree/master/0238-product-of-array-except-self) |
 | [1046-last-stone-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/1046-last-stone-weight) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Hash Table
 |  |
 | ------- |
@@ -230,6 +231,7 @@ Submissions from my leetcode
 | [0015-3sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0015-3sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -244,6 +246,7 @@ Submissions from my leetcode
 | [0215-kth-largest-element-in-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [1046-last-stone-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/1046-last-stone-weight) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -397,6 +400,7 @@ Submissions from my leetcode
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Newton's Method
 |  |
 | ------- |
@@ -445,6 +449,7 @@ Submissions from my leetcode
 | [0200-number-of-islands](https://github.com/ninawekunal/leetcode-submissions/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/ninawekunal/leetcode-submissions/tree/master/0994-rotting-oranges) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Monotonic Stack
 |  |
 | ------- |
