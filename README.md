@@ -88,6 +88,7 @@ Submissions from my leetcode
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ninawekunal/leetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0049-group-anagrams](https://github.com/ninawekunal/leetcode-submissions/tree/master/0049-group-anagrams) |
+| [0015-3sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0015-3sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -221,6 +222,7 @@ Submissions from my leetcode
 | [0242-valid-anagram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0242-valid-anagram) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ninawekunal/leetcode-submissions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0049-group-anagrams](https://github.com/ninawekunal/leetcode-submissions/tree/master/0049-group-anagrams) |
+| [0015-3sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0015-3sum) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -355,6 +357,7 @@ Submissions from my leetcode
 | [0977-squares-of-a-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [0125-valid-palindrome](https://github.com/ninawekunal/leetcode-submissions/tree/master/0125-valid-palindrome) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0015-3sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0015-3sum) |
 ## Binary Search
 |  |
 | ------- |
