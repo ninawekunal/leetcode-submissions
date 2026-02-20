@@ -90,6 +90,7 @@ Submissions from my leetcode
 | [0049-group-anagrams](https://github.com/ninawekunal/leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0015-3sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0015-3sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 ## Hash Table
 |  |
 | ------- |
@@ -121,6 +122,7 @@ Submissions from my leetcode
 | [0242-valid-anagram](https://github.com/ninawekunal/leetcode-submissions/tree/master/0242-valid-anagram) |
 | [0013-roman-to-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/ninawekunal/leetcode-submissions/tree/master/0049-group-anagrams) |
+| [0347-top-k-frequent-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 ## String
 |  |
 | ------- |
@@ -225,6 +227,7 @@ Submissions from my leetcode
 | [0049-group-anagrams](https://github.com/ninawekunal/leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0015-3sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0015-3sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -237,12 +240,14 @@ Submissions from my leetcode
 | [0767-reorganize-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0767-reorganize-string) |
 | [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 ## Bucket Sort
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/ninawekunal/leetcode-submissions/tree/master/0692-top-k-frequent-words) |
 | [0912-sort-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0912-sort-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/ninawekunal/leetcode-submissions/tree/master/0451-sort-characters-by-frequency) |
+| [0347-top-k-frequent-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 ## Counting
 |  |
 | ------- |
@@ -252,6 +257,7 @@ Submissions from my leetcode
 | [0387-first-unique-character-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/ninawekunal/leetcode-submissions/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ninawekunal/leetcode-submissions/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
+| [0347-top-k-frequent-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 ## Database
 |  |
 | ------- |
@@ -481,6 +487,7 @@ Submissions from my leetcode
 | [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [0053-maximum-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0053-maximum-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 ## Merge Sort
 |  |
 | ------- |
@@ -722,6 +729,7 @@ Submissions from my leetcode
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 ## K-D Tree
 |  |
 | ------- |
