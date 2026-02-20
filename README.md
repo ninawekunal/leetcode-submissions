@@ -95,6 +95,7 @@ Submissions from my leetcode
 | [1046-last-stone-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0088-merge-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0088-merge-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -234,6 +235,7 @@ Submissions from my leetcode
 | [0347-top-k-frequent-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0088-merge-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0088-merge-sorted-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -377,6 +379,7 @@ Submissions from my leetcode
 | [0125-valid-palindrome](https://github.com/ninawekunal/leetcode-submissions/tree/master/0125-valid-palindrome) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0015-3sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0015-3sum) |
+| [0088-merge-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0088-merge-sorted-array) |
 ## Binary Search
 |  |
 | ------- |
