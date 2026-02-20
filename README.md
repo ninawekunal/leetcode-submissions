@@ -92,6 +92,7 @@ Submissions from my leetcode
 | [0215-kth-largest-element-in-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [0238-product-of-array-except-self](https://github.com/ninawekunal/leetcode-submissions/tree/master/0238-product-of-array-except-self) |
+| [1046-last-stone-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/1046-last-stone-weight) |
 ## Hash Table
 |  |
 | ------- |
@@ -242,6 +243,7 @@ Submissions from my leetcode
 | [0973-k-closest-points-to-origin](https://github.com/ninawekunal/leetcode-submissions/tree/master/0973-k-closest-points-to-origin) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
+| [1046-last-stone-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/1046-last-stone-weight) |
 ## Bucket Sort
 |  |
 | ------- |
