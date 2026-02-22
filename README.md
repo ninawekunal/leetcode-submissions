@@ -166,6 +166,7 @@ Submissions from my leetcode
 | [0013-roman-to-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/ninawekunal/leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0680-valid-palindrome-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0680-valid-palindrome-ii) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/ninawekunal/leetcode-submissions/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 ## Sliding Window
 |  |
 | ------- |
@@ -423,6 +424,7 @@ Submissions from my leetcode
 | [0067-add-binary](https://github.com/ninawekunal/leetcode-submissions/tree/master/0067-add-binary) |
 | [0415-add-strings](https://github.com/ninawekunal/leetcode-submissions/tree/master/0415-add-strings) |
 | [0498-diagonal-traverse](https://github.com/ninawekunal/leetcode-submissions/tree/master/0498-diagonal-traverse) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/ninawekunal/leetcode-submissions/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 ## Number Theory
 |  |
 | ------- |
