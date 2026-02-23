@@ -102,6 +102,7 @@ Submissions from my leetcode
 | [0073-set-matrix-zeroes](https://github.com/ninawekunal/leetcode-submissions/tree/master/0073-set-matrix-zeroes) |
 | [0198-house-robber](https://github.com/ninawekunal/leetcode-submissions/tree/master/0198-house-robber) |
 | [1004-max-consecutive-ones-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1004-max-consecutive-ones-iii) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/ninawekunal/leetcode-submissions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Hash Table
 |  |
 | ------- |
@@ -435,6 +436,7 @@ Submissions from my leetcode
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0611-valid-triangle-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0611-valid-triangle-number) |
 | [1004-max-consecutive-ones-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1004-max-consecutive-ones-iii) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/ninawekunal/leetcode-submissions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Newton's Method
 |  |
 | ------- |
