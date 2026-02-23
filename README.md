@@ -96,6 +96,7 @@ Submissions from my leetcode
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0088-merge-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0088-merge-sorted-array) |
+| [0055-jump-game](https://github.com/ninawekunal/leetcode-submissions/tree/master/0055-jump-game) |
 ## Hash Table
 |  |
 | ------- |
@@ -508,6 +509,7 @@ Submissions from my leetcode
 | [0053-maximum-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0152-maximum-product-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ninawekunal/leetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0055-jump-game](https://github.com/ninawekunal/leetcode-submissions/tree/master/0055-jump-game) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -667,6 +669,7 @@ Submissions from my leetcode
 | [0670-maximum-swap](https://github.com/ninawekunal/leetcode-submissions/tree/master/0670-maximum-swap) |
 | [0680-valid-palindrome-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0680-valid-palindrome-ii) |
 | [0316-remove-duplicate-letters](https://github.com/ninawekunal/leetcode-submissions/tree/master/0316-remove-duplicate-letters) |
+| [0055-jump-game](https://github.com/ninawekunal/leetcode-submissions/tree/master/0055-jump-game) |
 ## Knapsack Problem
 |  |
 | ------- |
