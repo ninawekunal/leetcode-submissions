@@ -97,6 +97,7 @@ Submissions from my leetcode
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0088-merge-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0088-merge-sorted-array) |
 | [0055-jump-game](https://github.com/ninawekunal/leetcode-submissions/tree/master/0055-jump-game) |
+| [0042-trapping-rain-water](https://github.com/ninawekunal/leetcode-submissions/tree/master/0042-trapping-rain-water) |
 ## Hash Table
 |  |
 | ------- |
@@ -202,6 +203,7 @@ Submissions from my leetcode
 | [0071-simplify-path](https://github.com/ninawekunal/leetcode-submissions/tree/master/0071-simplify-path) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [0316-remove-duplicate-letters](https://github.com/ninawekunal/leetcode-submissions/tree/master/0316-remove-duplicate-letters) |
+| [0042-trapping-rain-water](https://github.com/ninawekunal/leetcode-submissions/tree/master/0042-trapping-rain-water) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -390,6 +392,7 @@ Submissions from my leetcode
 | [0088-merge-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0088-merge-sorted-array) |
 | [0680-valid-palindrome-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0680-valid-palindrome-ii) |
 | [0567-permutation-in-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0567-permutation-in-string) |
+| [0042-trapping-rain-water](https://github.com/ninawekunal/leetcode-submissions/tree/master/0042-trapping-rain-water) |
 ## Binary Search
 |  |
 | ------- |
@@ -482,6 +485,7 @@ Submissions from my leetcode
 | [1762-buildings-with-an-ocean-view](https://github.com/ninawekunal/leetcode-submissions/tree/master/1762-buildings-with-an-ocean-view) |
 | [0496-next-greater-element-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0496-next-greater-element-i) |
 | [0316-remove-duplicate-letters](https://github.com/ninawekunal/leetcode-submissions/tree/master/0316-remove-duplicate-letters) |
+| [0042-trapping-rain-water](https://github.com/ninawekunal/leetcode-submissions/tree/master/0042-trapping-rain-water) |
 ## Design
 |  |
 | ------- |
@@ -510,6 +514,7 @@ Submissions from my leetcode
 | [0152-maximum-product-subarray](https://github.com/ninawekunal/leetcode-submissions/tree/master/0152-maximum-product-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ninawekunal/leetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0055-jump-game](https://github.com/ninawekunal/leetcode-submissions/tree/master/0055-jump-game) |
+| [0042-trapping-rain-water](https://github.com/ninawekunal/leetcode-submissions/tree/master/0042-trapping-rain-water) |
 ## Divide and Conquer
 |  |
 | ------- |
