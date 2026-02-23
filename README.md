@@ -176,6 +176,7 @@ Submissions from my leetcode
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/ninawekunal/leetcode-submissions/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [0567-permutation-in-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0567-permutation-in-string) |
 | [0316-remove-duplicate-letters](https://github.com/ninawekunal/leetcode-submissions/tree/master/0316-remove-duplicate-letters) |
+| [0022-generate-parentheses](https://github.com/ninawekunal/leetcode-submissions/tree/master/0022-generate-parentheses) |
 ## Sliding Window
 |  |
 | ------- |
@@ -212,6 +213,7 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ninawekunal/leetcode-submissions/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/ninawekunal/leetcode-submissions/tree/master/0022-generate-parentheses) |
 ## Trie
 |  |
 | ------- |
@@ -524,6 +526,7 @@ Submissions from my leetcode
 | [0055-jump-game](https://github.com/ninawekunal/leetcode-submissions/tree/master/0055-jump-game) |
 | [0042-trapping-rain-water](https://github.com/ninawekunal/leetcode-submissions/tree/master/0042-trapping-rain-water) |
 | [0198-house-robber](https://github.com/ninawekunal/leetcode-submissions/tree/master/0198-house-robber) |
+| [0022-generate-parentheses](https://github.com/ninawekunal/leetcode-submissions/tree/master/0022-generate-parentheses) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -702,6 +705,7 @@ Submissions from my leetcode
 | ------- |
 | [0113-path-sum-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/ninawekunal/leetcode-submissions/tree/master/0257-binary-tree-paths) |
+| [0022-generate-parentheses](https://github.com/ninawekunal/leetcode-submissions/tree/master/0022-generate-parentheses) |
 ## Queue
 |  |
 | ------- |
