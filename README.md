@@ -98,6 +98,7 @@ Submissions from my leetcode
 | [0088-merge-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0088-merge-sorted-array) |
 | [0055-jump-game](https://github.com/ninawekunal/leetcode-submissions/tree/master/0055-jump-game) |
 | [0042-trapping-rain-water](https://github.com/ninawekunal/leetcode-submissions/tree/master/0042-trapping-rain-water) |
+| [0611-valid-triangle-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0611-valid-triangle-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -246,6 +247,7 @@ Submissions from my leetcode
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0088-merge-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0088-merge-sorted-array) |
+| [0611-valid-triangle-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0611-valid-triangle-number) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -393,6 +395,7 @@ Submissions from my leetcode
 | [0680-valid-palindrome-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0680-valid-palindrome-ii) |
 | [0567-permutation-in-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0567-permutation-in-string) |
 | [0042-trapping-rain-water](https://github.com/ninawekunal/leetcode-submissions/tree/master/0042-trapping-rain-water) |
+| [0611-valid-triangle-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0611-valid-triangle-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -421,6 +424,7 @@ Submissions from my leetcode
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0611-valid-triangle-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0611-valid-triangle-number) |
 ## Newton's Method
 |  |
 | ------- |
@@ -675,6 +679,7 @@ Submissions from my leetcode
 | [0680-valid-palindrome-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0680-valid-palindrome-ii) |
 | [0316-remove-duplicate-letters](https://github.com/ninawekunal/leetcode-submissions/tree/master/0316-remove-duplicate-letters) |
 | [0055-jump-game](https://github.com/ninawekunal/leetcode-submissions/tree/master/0055-jump-game) |
+| [0611-valid-triangle-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0611-valid-triangle-number) |
 ## Knapsack Problem
 |  |
 | ------- |
