@@ -99,6 +99,7 @@ Submissions from my leetcode
 | [0055-jump-game](https://github.com/ninawekunal/leetcode-submissions/tree/master/0055-jump-game) |
 | [0042-trapping-rain-water](https://github.com/ninawekunal/leetcode-submissions/tree/master/0042-trapping-rain-water) |
 | [0611-valid-triangle-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0611-valid-triangle-number) |
+| [0073-set-matrix-zeroes](https://github.com/ninawekunal/leetcode-submissions/tree/master/0073-set-matrix-zeroes) |
 ## Hash Table
 |  |
 | ------- |
@@ -132,6 +133,7 @@ Submissions from my leetcode
 | [0049-group-anagrams](https://github.com/ninawekunal/leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0347-top-k-frequent-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [0567-permutation-in-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0567-permutation-in-string) |
+| [0073-set-matrix-zeroes](https://github.com/ninawekunal/leetcode-submissions/tree/master/0073-set-matrix-zeroes) |
 ## String
 |  |
 | ------- |
@@ -476,6 +478,7 @@ Submissions from my leetcode
 | [0994-rotting-oranges](https://github.com/ninawekunal/leetcode-submissions/tree/master/0994-rotting-oranges) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/ninawekunal/leetcode-submissions/tree/master/0073-set-matrix-zeroes) |
 ## Monotonic Stack
 |  |
 | ------- |
