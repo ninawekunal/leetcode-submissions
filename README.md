@@ -551,6 +551,7 @@ Submissions from my leetcode
 | [0098-validate-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0098-validate-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0543-diameter-of-binary-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0101-symmetric-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0101-symmetric-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -579,6 +580,7 @@ Submissions from my leetcode
 | [0200-number-of-islands](https://github.com/ninawekunal/leetcode-submissions/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0695-max-area-of-island) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0101-symmetric-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0101-symmetric-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -621,6 +623,7 @@ Submissions from my leetcode
 | [0098-validate-binary-search-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0098-validate-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0543-diameter-of-binary-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0101-symmetric-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0101-symmetric-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -640,6 +643,7 @@ Submissions from my leetcode
 | [0695-max-area-of-island](https://github.com/ninawekunal/leetcode-submissions/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/ninawekunal/leetcode-submissions/tree/master/0994-rotting-oranges) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/ninawekunal/leetcode-submissions/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0101-symmetric-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0101-symmetric-tree) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
