@@ -128,6 +128,7 @@ Submissions from my leetcode
 | [0013-roman-to-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/ninawekunal/leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0347-top-k-frequent-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
+| [0567-permutation-in-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0567-permutation-in-string) |
 ## String
 |  |
 | ------- |
@@ -167,12 +168,14 @@ Submissions from my leetcode
 | [0049-group-anagrams](https://github.com/ninawekunal/leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0680-valid-palindrome-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0680-valid-palindrome-ii) |
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/ninawekunal/leetcode-submissions/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
+| [0567-permutation-in-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0567-permutation-in-string) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ninawekunal/leetcode-submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
 | [0643-maximum-average-subarray-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0643-maximum-average-subarray-i) |
+| [0567-permutation-in-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0567-permutation-in-string) |
 ## Stack
 |  |
 | ------- |
@@ -383,6 +386,7 @@ Submissions from my leetcode
 | [0015-3sum](https://github.com/ninawekunal/leetcode-submissions/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/0088-merge-sorted-array) |
 | [0680-valid-palindrome-ii](https://github.com/ninawekunal/leetcode-submissions/tree/master/0680-valid-palindrome-ii) |
+| [0567-permutation-in-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0567-permutation-in-string) |
 ## Binary Search
 |  |
 | ------- |
