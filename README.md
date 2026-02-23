@@ -100,6 +100,7 @@ Submissions from my leetcode
 | [0042-trapping-rain-water](https://github.com/ninawekunal/leetcode-submissions/tree/master/0042-trapping-rain-water) |
 | [0611-valid-triangle-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0611-valid-triangle-number) |
 | [0073-set-matrix-zeroes](https://github.com/ninawekunal/leetcode-submissions/tree/master/0073-set-matrix-zeroes) |
+| [0198-house-robber](https://github.com/ninawekunal/leetcode-submissions/tree/master/0198-house-robber) |
 ## Hash Table
 |  |
 | ------- |
@@ -522,6 +523,7 @@ Submissions from my leetcode
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ninawekunal/leetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0055-jump-game](https://github.com/ninawekunal/leetcode-submissions/tree/master/0055-jump-game) |
 | [0042-trapping-rain-water](https://github.com/ninawekunal/leetcode-submissions/tree/master/0042-trapping-rain-water) |
+| [0198-house-robber](https://github.com/ninawekunal/leetcode-submissions/tree/master/0198-house-robber) |
 ## Divide and Conquer
 |  |
 | ------- |
