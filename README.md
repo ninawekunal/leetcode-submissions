@@ -350,6 +350,7 @@ Submissions from my leetcode
 | [0009-palindrome-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/ninawekunal/leetcode-submissions/tree/master/0013-roman-to-integer) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ninawekunal/leetcode-submissions/tree/master/0628-maximum-product-of-three-numbers) |
+| [1492-the-kth-factor-of-n](https://github.com/ninawekunal/leetcode-submissions/tree/master/1492-the-kth-factor-of-n) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -452,6 +453,7 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/0258-add-digits) |
+| [1492-the-kth-factor-of-n](https://github.com/ninawekunal/leetcode-submissions/tree/master/1492-the-kth-factor-of-n) |
 ## String Matching
 |  |
 | ------- |
@@ -805,4 +807,8 @@ Submissions from my leetcode
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0543-diameter-of-binary-tree) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/ninawekunal/leetcode-submissions/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
