@@ -101,6 +101,7 @@ Submissions from my leetcode
 | [0611-valid-triangle-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0611-valid-triangle-number) |
 | [0073-set-matrix-zeroes](https://github.com/ninawekunal/leetcode-submissions/tree/master/0073-set-matrix-zeroes) |
 | [0198-house-robber](https://github.com/ninawekunal/leetcode-submissions/tree/master/0198-house-robber) |
+| [1004-max-consecutive-ones-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1004-max-consecutive-ones-iii) |
 ## Hash Table
 |  |
 | ------- |
@@ -184,6 +185,7 @@ Submissions from my leetcode
 | [0658-find-k-closest-elements](https://github.com/ninawekunal/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
 | [0643-maximum-average-subarray-i](https://github.com/ninawekunal/leetcode-submissions/tree/master/0643-maximum-average-subarray-i) |
 | [0567-permutation-in-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0567-permutation-in-string) |
+| [1004-max-consecutive-ones-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1004-max-consecutive-ones-iii) |
 ## Stack
 |  |
 | ------- |
@@ -368,6 +370,7 @@ Submissions from my leetcode
 | [0974-subarray-sums-divisible-by-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0724-find-pivot-index](https://github.com/ninawekunal/leetcode-submissions/tree/master/0724-find-pivot-index) |
 | [0238-product-of-array-except-self](https://github.com/ninawekunal/leetcode-submissions/tree/master/0238-product-of-array-except-self) |
+| [1004-max-consecutive-ones-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1004-max-consecutive-ones-iii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -430,6 +433,7 @@ Submissions from my leetcode
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0611-valid-triangle-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0611-valid-triangle-number) |
+| [1004-max-consecutive-ones-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1004-max-consecutive-ones-iii) |
 ## Newton's Method
 |  |
 | ------- |
