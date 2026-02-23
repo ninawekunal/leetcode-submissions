@@ -103,6 +103,7 @@ Submissions from my leetcode
 | [0198-house-robber](https://github.com/ninawekunal/leetcode-submissions/tree/master/0198-house-robber) |
 | [1004-max-consecutive-ones-iii](https://github.com/ninawekunal/leetcode-submissions/tree/master/1004-max-consecutive-ones-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/ninawekunal/leetcode-submissions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/ninawekunal/leetcode-submissions/tree/master/1962-remove-stones-to-minimize-the-total) |
 ## Hash Table
 |  |
 | ------- |
@@ -272,6 +273,7 @@ Submissions from my leetcode
 | [1046-last-stone-weight](https://github.com/ninawekunal/leetcode-submissions/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/ninawekunal/leetcode-submissions/tree/master/1962-remove-stones-to-minimize-the-total) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -696,6 +698,7 @@ Submissions from my leetcode
 | [0316-remove-duplicate-letters](https://github.com/ninawekunal/leetcode-submissions/tree/master/0316-remove-duplicate-letters) |
 | [0055-jump-game](https://github.com/ninawekunal/leetcode-submissions/tree/master/0055-jump-game) |
 | [0611-valid-triangle-number](https://github.com/ninawekunal/leetcode-submissions/tree/master/0611-valid-triangle-number) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/ninawekunal/leetcode-submissions/tree/master/1962-remove-stones-to-minimize-the-total) |
 ## Knapsack Problem
 |  |
 | ------- |
