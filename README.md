@@ -92,6 +92,7 @@ Submissions from my leetcode
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ninawekunal/leetcode-submissions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [1366-rank-teams-by-votes](https://github.com/ninawekunal/leetcode-submissions/tree/master/1366-rank-teams-by-votes) |
 | [1428-leftmost-column-with-at-least-a-one](https://github.com/ninawekunal/leetcode-submissions/tree/master/1428-leftmost-column-with-at-least-a-one) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/ninawekunal/leetcode-submissions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/ninawekunal/leetcode-submissions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
@@ -133,6 +134,7 @@ Submissions from my leetcode
 | [0974-subarray-sums-divisible-by-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ninawekunal/leetcode-submissions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1165-single-row-keyboard](https://github.com/ninawekunal/leetcode-submissions/tree/master/1165-single-row-keyboard) |
+| [1366-rank-teams-by-votes](https://github.com/ninawekunal/leetcode-submissions/tree/master/1366-rank-teams-by-votes) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ninawekunal/leetcode-submissions/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1487-making-file-names-unique](https://github.com/ninawekunal/leetcode-submissions/tree/master/1487-making-file-names-unique) |
 | [1570-dot-product-of-two-sparse-vectors](https://github.com/ninawekunal/leetcode-submissions/tree/master/1570-dot-product-of-two-sparse-vectors) |
@@ -175,6 +177,7 @@ Submissions from my leetcode
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1165-single-row-keyboard](https://github.com/ninawekunal/leetcode-submissions/tree/master/1165-single-row-keyboard) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/ninawekunal/leetcode-submissions/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
+| [1366-rank-teams-by-votes](https://github.com/ninawekunal/leetcode-submissions/tree/master/1366-rank-teams-by-votes) |
 | [1487-making-file-names-unique](https://github.com/ninawekunal/leetcode-submissions/tree/master/1487-making-file-names-unique) |
 | [1507-reformat-date](https://github.com/ninawekunal/leetcode-submissions/tree/master/1507-reformat-date) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/1805-number-of-different-integers-in-a-string) |
@@ -254,6 +257,7 @@ Submissions from my leetcode
 | [1094-car-pooling](https://github.com/ninawekunal/leetcode-submissions/tree/master/1094-car-pooling) |
 | [1099-two-sum-less-than-k](https://github.com/ninawekunal/leetcode-submissions/tree/master/1099-two-sum-less-than-k) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/ninawekunal/leetcode-submissions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1366-rank-teams-by-votes](https://github.com/ninawekunal/leetcode-submissions/tree/master/1366-rank-teams-by-votes) |
 | [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/ninawekunal/leetcode-submissions/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ninawekunal/leetcode-submissions/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ninawekunal/leetcode-submissions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -290,6 +294,7 @@ Submissions from my leetcode
 | [0692-top-k-frequent-words](https://github.com/ninawekunal/leetcode-submissions/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/ninawekunal/leetcode-submissions/tree/master/0767-reorganize-string) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/ninawekunal/leetcode-submissions/tree/master/0884-uncommon-words-from-two-sentences) |
+| [1366-rank-teams-by-votes](https://github.com/ninawekunal/leetcode-submissions/tree/master/1366-rank-teams-by-votes) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/ninawekunal/leetcode-submissions/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 ## Database
 |  |
