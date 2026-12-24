@@ -20,8 +20,7 @@ class Solution {
 
                 String row = val + "," + i;
                 String col = val + "," + j;
-                int q = ((i/3) * 3) + (j/3);
-                String quad = val + "," + q;
+                String quad = val + "," + (i/3) + "," + (j/3);
                 if (rows.contains(row) || cols.contains(col) || quads.contains(quad)) {
                     return false;
                 }
